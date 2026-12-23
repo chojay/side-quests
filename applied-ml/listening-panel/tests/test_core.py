@@ -1,4 +1,8 @@
 """Unit tests for the parts that decide what is measured: label mapping, answer parsing, metrics."""
+import csv
+import json
+import os
+
 import numpy as np
 import pytest
 
@@ -136,3 +140,50 @@ from listening_panel.eval.report import panel_student
 def test_h3_never_falls_back_to_a_single_teacher():
     assert panel_student(["probe_wavlm_human", "distill_wavlm_gpt-audio", "distill_wavlm_panel"]) == "distill_wavlm_panel"
     assert panel_student(["probe_wavlm_human", "distill_wavlm_gpt-audio"]) is None
+
+
+# ---- the label check is printed only for the answers it was made for ------------------------
+
+from listening_panel.eval.report import MAIN, label_check, write_markdown
+
+IDS, LABELS = ["a", "b", "c"], ["babbling", "cry", "other"]
+SAID = {m: ["cry", "cry", "other"] for m in MAIN}               # all three dispute "a" and agree with the label on "b" and "c"
+COUNTS = {"answered": 1, "sided_with_label": 0, "sided_with_models": 1, "unsure": 0, "other_answer": 0}
+CLIPS = {"disputed": {"a": "cry"}, "control": {"b": "cry"}}
+
+
+def _printed(tmp_path, preds, **check):
+    path = tmp_path / "check.json"
+    path.write_text(json.dumps(dict({"disputed": COUNTS, "control": COUNTS}, **check)))
+    out = {"n_test": 3, "class_counts": {}, "systems": {}, "controls": {}, "hypotheses": {}}
+    write_markdown(out, str(tmp_path / "R.md"), label_check(str(path), IDS, LABELS, preds))
+    text = (tmp_path / "R.md").read_text()
+    assert "Blind label check" in text
+    assert ("NOT SHOWN" in text) != ("| disputed | 1 |" in text)
+    return "NOT SHOWN" not in text
+
+
+def test_label_check_is_shown_for_its_own_run_only(tmp_path):
+    assert _printed(tmp_path, SAID, clips=CLIPS)
+    one = MAIN[0]
+    for other in (dict(SAID, **{one: ["babbling", "cry", "other"]}),    # "a" is no longer disputed
+                  dict(SAID, **{one: ["cry", "laughter", "other"]}),    # "b" is no longer a control clip
+                  {m: ["laughter", "cry", "other"] for m in MAIN},      # "a" is disputed with another answer
+                  {m: ["cry", "cry", "laughter"] for m in MAIN},        # "c" is disputed too
+                  {m: SAID[m] for m in MAIN[:2]}, {}):                  # a main listener is missing, or all of them
+        assert not _printed(tmp_path, other, clips=CLIPS)
+    assert not _printed(tmp_path, SAID)                                 # a file that does not say which clips it is about
+
+
+def test_no_label_check_no_section(tmp_path):
+    assert label_check(str(tmp_path / "none.json"), IDS, LABELS, SAID) is None
+
+
+def test_the_published_label_check_fits_the_published_answers():
+    root = os.path.join(os.path.dirname(__file__), "..", "results")
+    with open(os.path.join(root, "predictions_test.csv"), newline="") as fh:
+        rows = list(csv.DictReader(fh))
+    preds = {m: [r[m] for r in rows] for m in MAIN}
+    check = label_check(os.path.join(root, "astra_adjudication.json"), [r["clip_id"] for r in rows], [r["label"] for r in rows], preds)
+    assert check["fits_this_run"]
+    assert [len(check["clips"][g]) for g in ("disputed", "control")] == [check[g]["answered"] for g in ("disputed", "control")] == [33, 30]

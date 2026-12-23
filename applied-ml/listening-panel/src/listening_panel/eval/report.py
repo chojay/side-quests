@@ -55,6 +55,26 @@ def panel_student(names) -> str | None:
     return next((k for k in names if k.startswith("distill_") and k.endswith("_panel")), None)
 
 
+def label_check(path: str, ids: list[str], y: list[str], preds: dict) -> dict | None:
+    """The blind label check of the disputed clips, and whether it belongs to this run; None without a file.
+
+    Its counts hold for one set of listener answers. They belong to this run only when the main listeners
+    dispute the same clips with the same answers here, and still agree with the label on the control clips.
+    """
+    if not os.path.exists(path):
+        return None
+    with open(path) as fh:
+        check = json.load(fh)
+    disputed, agreed = {}, {}
+    if all(m in preds for m in MAIN):
+        for clip, label, *said in zip(ids, y, *(preds[m] for m in MAIN)):
+            if len(set(said)) == 1 and said[0] in CLASSES:
+                (agreed if said[0] == label else disputed)[clip] = said[0]
+    made_for = check.get("clips", {"disputed": None, "control": {}})
+    check["fits_this_run"] = made_for["disputed"] == disputed and made_for["control"].items() <= agreed.items()
+    return check
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--manifest", default="data/manifests/test.csv")
@@ -211,7 +231,8 @@ def main() -> None:
         w.writerow(["clip_id", "youtube_id", "label"] + names)
         for i, r in enumerate(rows):
             w.writerow([r["clip_id"], r["video_id"], y[i]] + [preds[n][i] for n in names])
-    write_markdown(out, os.path.join(a.results, "RESULTS.md"))
+    write_markdown(out, os.path.join(a.results, "RESULTS.md"),
+                   label_check(os.path.join(a.results, "astra_adjudication.json"), ids, y, preds))
     make_figures(out, preds, y, a.figures, act[0] if act else None)
     print(open(os.path.join(a.results, "RESULTS.md")).read())
 
@@ -235,7 +256,7 @@ def _fmt(x, nd=3):
     return "-" if x is None else ("%.*f" % (nd, x))
 
 
-def write_markdown(out: dict, path: str) -> None:
+def write_markdown(out: dict, path: str, check: dict | None = None) -> None:
     S = out["systems"]
     order = sorted(S, key=lambda k: -S[k].get("macro_f1", -1))
     L = ["# Results on the test split", "",
@@ -286,13 +307,15 @@ def write_markdown(out: dict, path: str) -> None:
         L += ["", "## Main listeners against every model trained on human labels (paired bootstrap, macro-F1)", "",
               "| Comparison | Difference [95 % CI] |", "|---|---|"]
         L += ["| %s | %+.3f [%+.3f, %+.3f] |" % ((k,) + tuple(v)) for k, v in out["zero_shot_minus_human_label_models"].items()]
-    adj = os.path.join(os.path.dirname(path), "astra_adjudication.json")
-    if os.path.exists(adj):
-        d = json.load(open(adj))
-        L += ["", "## Blind label check of disputed clips by a fourth model (not a human review)", "",
-              "| Group | Clips | Sided with AudioSet label | Sided with the three models | Other answer |", "|---|---|---|---|---|"]
+    if check:
+        L += ["", "## Blind label check of disputed clips by a fourth model (not a human review)", ""]
+    if check and not check["fits_this_run"]:
+        L.append("NOT SHOWN: results/astra_adjudication.json was made for other answers of the main listeners, so its "
+                 "counts say nothing about this run.")
+    elif check:
+        L += ["| Group | Clips | Sided with AudioSet label | Sided with the three models | Other answer |", "|---|---|---|---|---|"]
         for g in ("disputed", "control"):
-            v = d[g]
+            v = check[g]
             L.append("| %s | %d | %d | %d | %d |" % (g, v["answered"], v["sided_with_label"], v["sided_with_models"], v["other_answer"]))
     L += ["", "## Pre-registered hypotheses", ""]
     for h, v in out["hypotheses"].items():

@@ -204,11 +204,13 @@ def score(a) -> None:
         uns = sum(ans[k["item"]] == "unsure" for k in ks)
         out[g] = {"answered": n, "sided_with_label": lab, "sided_with_models": mod, "unsure": uns,
                   "other_answer": n - lab - mod - uns if g == "disputed" else n - lab - uns}
+    # which clips the counts are about, with the models' answer: eval/report.py prints them only for a run that has the same
+    out["clips"] = {g: {k["clip_id"]: k["models_said"] for k in key if k["group"] == g} for g in ("disputed", "control")}
     out["corrected_labels"] = {k["clip_id"]: ans[k["item"]] for k in key
                                if ans.get(k["item"]) in CLASSES and ans[k["item"]] != k["label"]}
     os.makedirs(os.path.dirname(a.out) or ".", exist_ok=True)
     json.dump(out, open(a.out, "w"), indent=1)
-    print(json.dumps({k: v for k, v in out.items() if k != "corrected_labels"}, indent=1),
+    print(json.dumps({k: v for k, v in out.items() if k in ("disputed", "control")}, indent=1),
           "\ncorrected labels:", len(out["corrected_labels"]))
 
 

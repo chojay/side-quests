@@ -122,7 +122,8 @@ only; no metric is re-scored on its labels.
   That is the panel's own blind spot (hypothesis H4), not a label error.
 * So part of the gap between the models and AudioSet is likely label noise in AudioSet, and part is a
   shared model error on babbling. A human listener is still the right check; the review tool
-  (`feedback/review.py build` or `serve`) is built for one. Counts: `results/astra_adjudication.json`.
+  (`feedback/review.py build` or `serve`) is built for one. Counts and clips: `results/astra_adjudication.json`;
+  `make report` prints them only when the three main models gave the same answers on those clips.
 
 ## Reproduce
 
