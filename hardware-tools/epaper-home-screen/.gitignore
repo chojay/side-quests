@@ -1,0 +1,15 @@
+# Your own household: entity names, cached states, meter files, the drawn pages
+config.json
+data/
+my-pages/
+demo-output/
+
+# Firmware secrets and build output
+firmware/secrets.yaml
+firmware/.esphome/
+firmware/.gitignore
+
+__pycache__/
+*.pyc
+.venv/
+.venv-esphome/

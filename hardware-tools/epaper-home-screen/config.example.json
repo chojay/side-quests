@@ -1,0 +1,77 @@
+{
+  "host": "",
+  "port": 8480,
+  "data_dir": "data",
+  "temperature_unit": "°C",
+  "low_battery": 20,
+  "co2_limit": 1000,
+  "weather": "weather.home",
+  "outdoor_aqi": "sensor.outdoor_aqi",
+
+  "rotation": {
+    "pages": [["running", 6], ["doors", 6], ["batteries", 4], ["climate", 4], ["utilities", 4]],
+    "button_hold_min": 12,
+    "night": {"from": 23, "to": 7, "page": "doors", "sleep_min": 45}
+  },
+
+  "appliances": [
+    {"name": "Dishwasher", "status": "sensor.dishwasher_status", "running_states": ["washing", "drying"], "paused_states": ["paused"],
+     "total_min": "sensor.dishwasher_program_minutes", "ends_at": "sensor.dishwasher_finish_time"},
+    {"name": "Robot Vacuum", "status": "vacuum.robot_vacuum", "running_states": ["cleaning"], "paused_states": ["paused"],
+     "progress": "sensor.robot_vacuum_progress", "place": "sensor.robot_vacuum_room"},
+    {"name": "Washer Dryer", "status": "sensor.washer_dryer_status", "running_states": ["washing", "drying"],
+     "total_min": "sensor.washer_dryer_program_minutes"},
+    {"name": "Car Charger", "status": "sensor.car_charger_status", "running_states": ["charging"],
+     "progress": "sensor.car_charge_level", "ends_at": "sensor.car_charger_finish_time"},
+    {"name": "Drip Irrigation", "status": "switch.drip_irrigation", "running_states": ["on"]}
+  ],
+
+  "todo": [
+    {"job": "Refill Softener Salt", "entity": "sensor.water_softener_salt", "below": 15},
+    {"job": "Water the Fig Tree", "entity": "sensor.fig_tree_soil_moisture", "below": 25, "note": "Dry"},
+    {"job": "Empty the Dehumidifier", "entity": "binary_sensor.dehumidifier_tank_full", "is": "on", "note": "Full"},
+    {"job": "Replace Range Hood Filter", "entity": "sensor.range_hood_filter_life", "below": 10}
+  ],
+
+  "doors": [
+    {"name": "Courtyard", "lock": "lock.courtyard", "battery": "sensor.courtyard_battery"},
+    {"name": "Music Room", "lock": "lock.music_room", "battery": "sensor.music_room_battery", "locks_daily_at": "13:30"},
+    {"name": "Darkroom", "lock": "lock.darkroom", "battery": "sensor.darkroom_battery", "auto_lock_min": null}
+  ],
+
+  "air": [
+    {"name": "Office", "co2": "sensor.office_co2", "battery": "sensor.office_co2_battery"},
+    {"name": "Library", "co2": "sensor.library_co2", "battery": "sensor.library_co2_battery"}
+  ],
+
+  "leaks": [
+    {"name": "Aquarium", "sensor": "binary_sensor.aquarium_leak", "battery": "sensor.aquarium_leak_battery"},
+    {"name": "Greenhouse", "sensor": "binary_sensor.greenhouse_leak", "battery": "sensor.greenhouse_leak_battery"},
+    {"name": "Seed Shelf", "sensor": "binary_sensor.seed_shelf_leak", "battery": "sensor.seed_shelf_leak_battery"},
+    {"name": "Print Room", "sensor": "binary_sensor.print_room_leak", "battery": "sensor.print_room_leak_battery"}
+  ],
+
+  "batteries": [
+    {"title": "ROOM SENSORS", "kind": "Sensor", "hub": "Sensor Hub",
+     "items": {"Studio": "sensor.studio_battery", "Loft": "sensor.loft_battery", "Sunroom": "sensor.sunroom_battery",
+               "Pantry": "sensor.pantry_battery", "Attic": "sensor.attic_battery"}},
+    {"title": "WINDOW BLINDS", "kind": "Blind", "rechargeable": true,
+     "items": {"Studio": "sensor.studio_blind_battery", "Loft": "sensor.loft_blind_battery", "Library": "sensor.library_blind_battery"}},
+    {"title": "REMOTES", "kind": "Remote",
+     "items": {"Ceiling Fan": "binary_sensor.ceiling_fan_remote_battery", "Speaker": "binary_sensor.speaker_remote_battery"}}
+  ],
+
+  "climate": [
+    {"name": "Whole House", "entity": "climate.whole_house", "cost_per_hour": {"heat": 3.00, "cool": 2.00}},
+    {"name": "Studio Heater", "entity": "climate.studio_heater", "cost_per_hour": {"heat": 0.80}},
+    {"name": "Loft Heat Pump", "entity": "climate.loft_heat_pump", "cost_per_hour": {"heat": 0.40, "cool": 0.40}}
+  ],
+
+  "utilities": {
+    "meters": [
+      {"name": "Electricity", "unit": "kWh", "csv": "data/electricity.csv", "price": 0.30, "fixed_per_month": 20, "decimals": 1},
+      {"name": "Water", "unit": "m³", "csv": "data/water.csv", "price": 2.00, "fixed_per_month": 10, "decimals": 1, "whole_steps": true},
+      {"name": "Gas", "unit": "m³", "csv": "data/gas.csv", "price": 0.50, "fixed_per_month": 15, "decimals": 1}
+    ]
+  }
+}

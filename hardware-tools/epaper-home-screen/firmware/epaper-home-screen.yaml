@@ -1,0 +1,200 @@
+# ESPHome firmware for the Seeed reTerminal E1001 (7.5 inch, 800 x 480, black and white, ESP32-S3).
+#
+# It wakes, joins the Wi-Fi, downloads one picture, shows it, asks the server how long to sleep, and sleeps. It knows
+# nothing about pages, so a layout change never needs a new flash.
+#
+#   green button (GPIO3)         next page
+#   right white button (GPIO4)   refresh the same page
+#   left white button (GPIO5)    held while the panel wakes: stay awake 10 minutes, for updates over the air
+#
+# Copy secrets.example.yaml to secrets.yaml and fill it in first. The image and ota blocks use the spelling of ESPHome
+# 2026.12, which needs Python 3.12 or newer; on an older Python, pip installs an ESPHome that cannot read them.
+
+substitutions:
+  name: epaper-home-screen
+  server: !secret server_url
+
+esphome:
+  name: ${name}
+  min_version: 2026.12.1
+  includes:
+    - <driver/rtc_io.h>
+  on_boot:
+    - priority: 600
+      then:
+        - output.turn_on: battery_sense
+        - lambda: |-
+            // The buttons have no resistors of their own. Without these lines the pull-ups are off in deep sleep,
+            // the pins float, and a press does not wake the chip.
+            esp_sleep_pd_config(ESP_PD_DOMAIN_RTC_PERIPH, ESP_PD_OPTION_ON);
+            for (gpio_num_t pin : {GPIO_NUM_3, GPIO_NUM_4}) {
+              rtc_gpio_init(pin);
+              rtc_gpio_set_direction(pin, RTC_GPIO_MODE_INPUT_ONLY);
+              rtc_gpio_pulldown_dis(pin);
+              rtc_gpio_pullup_en(pin);
+            }
+    - priority: -100
+      then:
+        - if:
+            condition:
+              binary_sensor.is_on: stay_awake
+            then:
+              - deep_sleep.prevent: sleeper
+              - logger.log: "left button held: awake for 10 minutes"
+              - delay: 10min
+              - deep_sleep.allow: sleeper
+        - wait_until:
+            condition:
+              wifi.connected:
+            timeout: 30s
+        - if:
+            condition:
+              wifi.connected:
+            then:
+              - lambda: |-
+                  // Which pin ended the sleep? Bit 3 is the green button.
+                  if (esp_sleep_get_ext1_wakeup_status() & (1ULL << 3)) {
+                    id(picture).set_url("${server}/device/screen.png?button=next");
+                  }
+              - component.update: picture
+            else:
+              - deep_sleep.enter:
+                  id: sleeper
+                  sleep_duration: 10min
+
+esp32:
+  board: esp32-s3-devkitc-1
+  framework:
+    type: arduino
+
+psram:                          # room for the PNG and the decoded picture
+  mode: octal
+  speed: 80MHz
+
+logger:
+  hardware_uart: UART0          # the USB-C port
+
+api:
+  encryption:
+    key: !secret api_key
+  reboot_timeout: 0s            # the default restarts a panel that no Home Assistant connects to
+
+ota:
+  - platform: esphome
+    encryption:                 # with the key of the api block
+
+wifi:
+  ssid: !secret wifi_ssid
+  password: !secret wifi_password
+  fast_connect: true
+
+http_request:
+  verify_ssl: false             # plain HTTP inside the home network
+  timeout: 20s
+  watchdog_timeout: 25s
+
+deep_sleep:
+  id: sleeper
+  esp32_ext1_wakeup:
+    pins:
+      - number: GPIO3
+        mode: INPUT_PULLUP
+      - number: GPIO4
+        mode: INPUT_PULLUP
+    mode: ANY_LOW
+
+image:
+  - platform: online_image
+    id: picture
+    url: ${server}/device/screen.png
+    format: PNG
+    type: BINARY
+    buffer_size: 65536
+    update_interval: never
+    on_download_finished:
+      - component.update: panel
+      - delay: 4s               # the refresh must end before the power goes
+      - script.execute: ask_and_sleep
+    on_error:                   # the panel keeps the old picture without power; try again soon
+      - logger.log: "download failed, the old picture stays"
+      - deep_sleep.enter:
+          id: sleeper
+          sleep_duration: 5min
+
+globals:
+  - id: sleep_s
+    type: int
+    restore_value: false
+    initial_value: "600"
+
+script:
+  - id: ask_and_sleep
+    then:
+      - http_request.get:
+          url: ${server}/device/sleep
+          capture_response: true
+          max_response_buffer_size: 32
+          on_response:
+            then:
+              - lambda: |-
+                  int seconds = atoi(body.c_str());
+                  id(sleep_s) = (seconds < 60 || seconds > 7200) ? 600 : seconds;
+          on_error:
+            then:
+              - lambda: id(sleep_s) = 600;
+      - deep_sleep.enter:
+          id: sleeper
+          sleep_duration: !lambda "return id(sleep_s) * 1000;"
+
+spi:
+  clk_pin: GPIO7
+  mosi_pin: GPIO9
+
+display:
+  - platform: waveshare_epaper
+    id: panel
+    model: 7.50inv2
+    cs_pin: GPIO10
+    dc_pin: GPIO11
+    reset_pin:
+      number: GPIO12
+      inverted: false
+    busy_pin:
+      number: GPIO13
+      inverted: true
+    update_interval: never
+    lambda: |-
+      it.image(0, 0, id(picture), COLOR_ON, COLOR_OFF);
+
+# The board's own temperature, humidity and battery voltage, for Home Assistant. Sent while the panel is awake.
+i2c:
+  scl: GPIO20
+  sda: GPIO19
+
+output:
+  - platform: gpio
+    pin: GPIO21                 # connects the battery to the voltage divider on GPIO1
+    id: battery_sense
+
+sensor:
+  - platform: sht4x
+    temperature:
+      name: "Panel Temperature"
+    humidity:
+      name: "Panel Humidity"
+    update_interval: 10s
+  - platform: adc
+    pin: GPIO1
+    name: "Panel Battery Voltage"
+    attenuation: 12db
+    update_interval: 10s
+    filters:
+      - multiply: 2.0
+
+binary_sensor:
+  - platform: gpio
+    id: stay_awake
+    pin:
+      number: GPIO5
+      mode: INPUT_PULLUP
+      inverted: true
