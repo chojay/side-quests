@@ -85,13 +85,13 @@ class RealVideo(Case):
     def test_a_run_leaves_the_table_and_the_picture_only(self):
         self.make_video()
         self.assertEqual(self.start().wait(120), 0)
-        self.assertEqual(self.new_files(), ["report/plots/20260316_093000.png", "report/report.md"])
+        self.assertEqual(self.new_files(), [f"report/plots/{GOOD}.png", "report/report.md"])
 
     def test_a_clip_that_fails_leaves_no_sound(self):
         self.make_video()
         (self.box / "clips" / BROKEN).write_bytes(b"not a video")
         self.assertNotEqual(self.start().wait(120), 0)
-        self.assertEqual(self.new_files(), ["report/plots/20260316_093000.png"])
+        self.assertEqual(self.new_files(), [f"report/plots/{GOOD}.png"])
 
     def test_the_pipe_gives_the_same_samples_as_the_wav(self):
         np.testing.assert_array_equal(nm.extract_audio(self.make_video()), nm.load_wav(self.wav))

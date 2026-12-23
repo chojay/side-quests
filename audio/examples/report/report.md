@@ -19,4 +19,4 @@ Permitted-hours window: 08:00-18:00 (weekdays only)
 | 2026-03-16 | 07 | 2 | 0.2 | 0.2 | -29.5 |
 | 2026-03-16 | 09 | 3 | 0.8 | - | -19.5 |
 
-Plots per clip are in `plots/`.
+Plots per clip are in `plots/`, named after the clip.

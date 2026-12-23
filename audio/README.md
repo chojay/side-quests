@@ -45,7 +45,7 @@ The [example report](examples/report/report.md) and its plots come from that
 synthetic run. The 07:15 clip's hammering lands in the "outside permitted"
 column; the 13:00 clip is background only and produces zero events:
 
-![Example: a synthetic 07:15 clip. Two hammer-burst events are shaded on the dBFS level timeline above a spectrogram with one column per second; both bursts show as blocks across all frequencies](examples/report/plots/20260316_071500.png)
+![Example: a synthetic 07:15 clip. Two hammer-burst events are shaded on the dBFS level timeline above a spectrogram with one column per second; both bursts show as blocks across all frequencies](examples/report/plots/20260316_071500.wav.png)
 
 ## Privacy and safety by design
 

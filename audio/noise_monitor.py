@@ -106,7 +106,8 @@ def detect_events(t, db, rise_db=12.0, fall_db=6.0, min_dur_s=3.0, merge_gap_s=5
     Baseline = rolling median (5 min each side). An event opens when level exceeds
     baseline + rise_db, closes when it drops under baseline + fall_db
     (hysteresis), must last min_dur_s, and events closer than merge_gap_s
-    are merged. Returns list of (t_start, t_end, peak_db, mean_db).
+    are merged. An event that still runs when the clip ends counts up to the
+    end. Returns list of (t_start, t_end, peak_db, mean_db).
     """
     if len(db) == 0:
         return []
@@ -122,18 +123,19 @@ def detect_events(t, db, rise_db=12.0, fall_db=6.0, min_dur_s=3.0, merge_gap_s=5
             events.append((open_i, i))
             open_i = None
     if open_i is not None:
-        events.append((open_i, len(db) - 1))
+        events.append((open_i, len(db)))
     merged = []
-    for s, e in events:
-        if merged and t[s] - t[merged[-1][1]] <= merge_gap_s:
+    for s, e in events:                     # e = the first window after the event
+        if merged and (s - merged[-1][1]) * WIN_S <= merge_gap_s:
             merged[-1] = (merged[-1][0], e)
         else:
             merged.append((s, e))
     out = []
     for s, e in merged:
-        if t[e] - t[s] >= min_dur_s:
-            out.append((float(t[s]), float(t[e]),
-                        float(db[s:e + 1].max()), float(db[s:e + 1].mean())))
+        dur = (e - s) * WIN_S
+        if dur >= min_dur_s:
+            out.append((float(t[s]), float(t[s] + dur),
+                        float(db[s:e].max()), float(db[s:e].mean())))
     return out
 
 
@@ -232,7 +234,8 @@ def run(args):
         events = detect_events(t, db, rise_db=args.threshold_db)
         spec = per_second(spectrogram_arrays(x), len(x) // SR)
         start = clip_start_time(clip, args.ts_regex)
-        plot_clip(t, db, events, spec, plots / (clip.stem + ".png"),
+        # The whole file name: 093000.mp4 and 093000.wav are two clips.
+        plot_clip(t, db, events, spec, plots / (clip.name + ".png"),
                   f"{clip.name}  ({start:%Y-%m-%d %H:%M})")
         loud_s = sum(e - s for s, e, _, _ in events)
         rows.append((clip.name, start, len(t) * WIN_S, events, loud_s))
@@ -263,7 +266,7 @@ def run(args):
     for (day, hour), (n_ev, secs, out_secs, peak) in sorted(hour_stats.items()):
         flag = f"{out_secs / 60:.1f}" if out_secs else "-"
         md.append(f"| {day} | {hour:02d} | {n_ev} | {secs / 60:.1f} | {flag} | {peak:.1f} |")
-    md += ["", "Plots per clip are in `plots/`.", ""]
+    md += ["", "Plots per clip are in `plots/`, named after the clip.", ""]
     (out / "report.md").write_text("\n".join(md))
     print(f"report: {out / 'report.md'}")
 
