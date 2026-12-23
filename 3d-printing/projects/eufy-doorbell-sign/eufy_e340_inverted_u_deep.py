@@ -3,8 +3,8 @@
 Eufy E340 - INVERTED-U sign, DEEP ANGLED hug (grips doorbell + angled bracket)
 
 Like eufy_e340_inverted_u_walled.py, but the perimeter hug wall is DEEPER and is
-extruded ALONG THE DOORBELL'S 15deg TILTED NORMAL (aim-left, matching the Eufy
-wedge), so it follows the tilted unit all the way back and also hugs the angled
+extruded ALONG THE TILTED NORMAL of a doorbell on a 15deg wedge bracket (the one
+eufy sells for the E340), so it follows the tilted unit all the way back and also hugs the angled
 bracket/wedge behind it - much more stability, and it can't bind (a straight deep
 wall would, since the tilt shifts the side ~tan15 per mm of depth).
 
@@ -13,13 +13,13 @@ wall would, since the tilt shifts the side ~tan15 per mm of depth).
     the 15deg normal -> tracks the doorbell sides + reaches the angled bracket.
   - Prints LYING FLAT: the wall leans 15deg (a printable overhang), support-free.
 
-NEEDS CONFIRMATION (send a side-profile photo of your mounted unit):
+SET FOR YOUR MOUNT BEFORE PRINTING (the values here are an example):
   - WALL_DEPTH (20mm) and the assembly depth: the wedge pushes the doorbell out,
     so the right depth to reach the bracket depends on your wedge's protrusion.
-  - TILT_DEG / AIM_LEFT must match how YOUR wedge is oriented.
+  - TILT_DEG / AIM_LEFT must match the wedge and the way it is turned.
   - HUG_CLEAR (1.2mm) snugness.
 
-Doorbell 152.4 (H) x 51.6 (W) x 28.2 (D) mm; tilt 15deg aim-left (from your wedge).
+Doorbell 152.4 (H) x 51.6 (W) x 28.2 (D) mm.
 
 Usage: ../../.venv-3dp/bin/python eufy_e340_inverted_u_deep.py
 """
@@ -28,8 +28,8 @@ from build123d import *
 
 # ─── DOORBELL + TILT ───────────────────────────────────────────
 DB_W, DB_H, DB_R = 51.6, 152.4, 9.0
-TILT_DEG = 15.0
-AIM_LEFT = True
+TILT_DEG = 15.0          # example; 0 for a doorbell flat on the wall
+AIM_LEFT = True          # example; False mirrors the hug wall
 TH = math.radians(TILT_DEG)
 SIN, COS = math.sin(TH), math.cos(TH)
 NX = -SIN if AIM_LEFT else SIN

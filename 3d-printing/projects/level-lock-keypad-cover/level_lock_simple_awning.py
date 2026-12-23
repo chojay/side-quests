@@ -46,7 +46,7 @@ with BuildPart() as cover:
     extrude(amount=BACK_PLATE_THICKNESS)
     print(f"After backplate: Volume = {cover.part.volume:.2f} mm³")
 
-    # 2. Circle cutout for Level Lock Pro - cut through the back plate
+    # 2. Circle cutout for the lock - cut through the back plate
     with BuildSketch(Plane.XY):
         with Locations((0, circle_center_y)):
             Circle(LOCK_RADIUS)

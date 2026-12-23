@@ -10,8 +10,8 @@ and no "old version of Bambu Studio" warning.
 Filament 1 = Black  PETG  (frame ring + sign plaque)
 Filament 2 = White  PETG  (raised text + outline)
 
-PETG (not PLA) because the frame lives outdoors on a front door; PLA sags in
-direct sun. Swap to ASA for the best UV resistance (see README).
+PETG (not PLA) because a doorbell frame lives outdoors; PLA sags in direct
+sun. Swap to ASA for the best UV resistance (see README).
 
 Usage:  ../../.venv-3dp/bin/python create_3mf.py   (run eufy_e340_frame.py first)
 """

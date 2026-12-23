@@ -110,9 +110,9 @@ from the pivots:
 
 - **A single vendor spec page is NOT a primary source.** eufy's own page listed the
   E340 at 138 mm tall; Home Depot (5.91"), B&H (6.0") and CHOICE (150 mm) all said
-  ~150 mm. The surround was cut to a 139 mm opening and came out ~11 mm shorter than
-  the real unit. Cross-check 2-3 sources and size to the worst case (this is section 1,
-  re-learned the hard way). When the user owns the part, their caliper outranks all of it.
+  ~150 mm. The surround was cut to a 139 mm opening, ~11 mm shorter than what the
+  retailers list. Cross-check 2-3 sources and size to the worst case (this is section 1,
+  re-learned the hard way). If you own the part, your caliper outranks all of it.
 - **"Surround" and "cover" are opposite fit problems - do not reuse the number.** A
   trapped surround has the object pass THROUGH (opening ~= object, object fills it,
   installed once between wall and unit). A removable cover SLIPS OVER the front, so the
@@ -136,8 +136,8 @@ from the pivots:
   must be INLAID (recessed + accent-colour fill in the bed layers); you cannot raise text
   into the bed. Same 2-colour result, opposite geometry.
 - **Attach to the object, not the wall, when the object can move.** Because the cover
-  grips the doorbell it rides whatever angle the tilt wedge sets - the elaborate
-  wall-flush 15deg wedge geometry from the mounted version became unnecessary. A clip-on
+  grips the doorbell it rides whatever angle a tilt wedge sets - the elaborate
+  wall-flush 15deg wedge geometry of the second version became unnecessary. A clip-on
   is mount/tilt-agnostic.
 - **(Recurring CAD trap)** Text glyphs + an outline ring in ONE `BuildSketch` get erased
   by the outline's inner `Mode.SUBTRACT` (it subtracts from everything in the sketch,
@@ -162,8 +162,8 @@ from the pivots:
   line). Fix: OVERLAP the two solids a few mm (here the grip block was extended up past the
   doorbell top, where the overlap is hidden) so the union is a real volume, not a tangent.
 - **Size to the worst case across vendors, literally.** eufy said 138 mm, Home Depot 150.1,
-  B&H 6.0in=152.4. The 150.1 cover still printed ~1 mm short; 152.4 was the worst case and
-  the right pick. Don't average - take the max for a slip-over fit.
+  B&H 6.0in=152.4. A cover sized to 150.1 is 2.3 mm under the worst case; 152.4 was the
+  right pick. Don't average - take the max for a slip-over fit.
 
 ---
 

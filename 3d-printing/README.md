@@ -1,8 +1,8 @@
 # 3D Printing as Code
 
-Everything here is CAD-as-code: parts are Python (build123d, CadQuery, trimesh + manifold3d) or OpenSCAD, and every STL/3MF is reproducible by running a script. No GUI CAD files, no orphaned meshes. This folder is a curated slice of a private workshop that currently holds 105 Python generators and 41 OpenSCAD files across ~30 projects, all printed on a Bambu Lab H2D (350 x 320 x 325 mm).
+Everything here is CAD-as-code: parts are Python (build123d, CadQuery, trimesh + manifold3d) or OpenSCAD, and every STL/3MF is reproducible by running a script. No GUI CAD files, no orphaned meshes. This folder is a curated slice of a private workshop that currently holds 105 Python generators and 41 OpenSCAD files across ~30 projects, made for a Bambu Lab H2D (350 x 320 x 325 mm).
 
-I did not set out to build a CAD portfolio. Each part exists because something in the house was broken, missing, or unsafe, and modeling it as code turned out to compound: clearance conventions, validation patterns, and grab-feature geometry migrate between projects as copied constants and habits, not as tribal memory.
+I did not set out to build a CAD portfolio. Most parts exist because something was broken, missing, or unsafe, and modeling them as code turned out to compound: clearance conventions, validation patterns, and grab-feature geometry migrate between projects as copied constants and habits, not as tribal memory.
 
 <table>
 <tr>
@@ -40,7 +40,7 @@ The two documents in [playbooks/](playbooks/) are the distilled output of the wh
 | [hallway-louver-vent](projects/hallway-louver-vent/) | 90-degree diverter for a register dead-ended under a cabinet; free-area arithmetic before printing, one-piece 20 mm plinth with zero supports and zero glue |
 | [kitchen-luxe-vent](projects/kitchen-luxe-vent/) | Frameless language pushed to maximum airflow: three nested 5 mm channels and hidden magnet pockets, the pivot taken after the 9% free-area lesson |
 | [honeywell-locking-nut](projects/honeywell-locking-nut/) | Multi-start thread replacement part; 8-ring overnight test matrix bracketing pitch/profile/depth/starts |
-| [level-lock-keypad-cover](projects/level-lock-keypad-cover/) | Rain awning fitting a Level Lock keypad; 4 architectures to a 15-degree awning 40% lighter, a phantom-backplate bug settled by 3-tool mesh forensics |
+| [level-lock-keypad-cover](projects/level-lock-keypad-cover/) | Rain awning sized for a Level Lock keypad; 4 architectures to a 15-degree awning 40% lighter, a phantom-backplate bug settled by 3-tool mesh forensics |
 | [eufy-doorbell-sign](projects/eufy-doorbell-sign/) | "Please don't ring" doorbell sign frame with configurable text; 4 mounting architectures, hand-rolled dual-color 3MF writer |
 | [coffee-scale-holder](projects/coffee-scale-holder/) | Under-beam garage docks; 4 architectures in one session, designed around an undocumented port location |
 | [glove-dispenser](projects/glove-dispenser/) | The original sleeve + scoop + keyhole design DNA the later holders inherit |
@@ -68,7 +68,7 @@ The playbooks exist because things went wrong, repeatedly:
 
 - A fillet silently no-opped for five versions (local vs world coordinates in a sketch context).
 - A wrongly rotated export passed every containment test, because the tests derived from the same wrong transform. Only rendering "what touches the bed" caught it.
-- Trusting one vendor's spec sheet produced a part 11 mm short; the corrected rule is max-across-vendors.
+- Trusting one vendor's spec sheet made a part at least 11 mm shorter than the other vendors list; the corrected rule is max-across-vendors.
 - Hand-built triangle meshes produced non-manifold T-junctions until the toolchain standardized on manifold3d.
 - A ventilation lattice printed as blind dimples: the rotated drill cylinders grew backward from the wall's centerline, and every watertight check passed, because a dimpled solid is perfectly manifold.
 - A beautiful frameless vent starved the room of airflow (9% free area) and had to be redesigned around porosity math.
@@ -86,7 +86,7 @@ The stable division of labor: the AI writes geometry and checks, the human owns 
 
 One project adapts a community concept and says so in its README (sebtobar's Ring doorbell sign idea; the geometry here was authored independently). Third-party STLs, fonts, and vendor photos are not redistributed. Designs that would be derivative of protected commercial products or of third-party models with restrictive or unverified licenses are deliberately not published, even where a private version exists.
 
-A concrete example of that last rule: the most-liked sign on my front door is a text remix of Ahrar Monsur's ["Peeking Cat" No Soliciting Sign](https://makerworld.com/en/models/2626138-peeking-cat-no-soliciting-sign) (text swapped in the slicer to cover flyers and surveys too). It is not in this repo, in mesh or image form, because the model's MakerWorld Exclusive License permits derivatives only on MakerWorld itself. Licenses get checked before publication, not after; the remix lives on the door, not in git.
+A concrete example of that last rule: the most-liked sign I have printed is a text remix of Ahrar Monsur's ["Peeking Cat" No Soliciting Sign](https://makerworld.com/en/models/2626138-peeking-cat-no-soliciting-sign) (text swapped in the slicer to cover flyers and surveys too). It is not in this repo, in mesh or image form, because the model's MakerWorld Exclusive License permits derivatives only on MakerWorld itself. Licenses get checked before publication, not after; the remix stays out of git.
 
 The remix workflow itself is generic and worth having, since no protected geometry is involved in describing it:
 

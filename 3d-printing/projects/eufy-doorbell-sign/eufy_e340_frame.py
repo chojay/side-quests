@@ -10,7 +10,7 @@ it for a Wyze doorbell by resizing the opening, which is exactly the adaptation
 done here. The message is configurable: set LINE1 / LINE2 below; the font size
 auto-fits the wider line to the plaque.
 
-=== MEASURED / SOURCE DIMENSIONS (record verbatim; do not re-research) ===
+=== SOURCE DIMENSIONS (record verbatim; do not re-research) ===
 Eufy E340 body (eufy official spec, support.nz.eufy.com art. 154000242527):
     138 mm (H) x 50 mm (W) x 27.5 mm (D)      <- PRIMARY, used to size opening
     Retail listings (B&H) quote 6.0x1.9x1.2in / 152x48x30mm; the 152mm "height"
@@ -42,7 +42,7 @@ Requires: build123d >= 0.10, trimesh
 import os
 from build123d import *
 
-# ─── DOORBELL (measured) ───────────────────────────────────────
+# ─── DOORBELL (official spec) ───────────────────────────────────────
 DEVICE_W = 50.0      # mm  E340 body width
 DEVICE_H = 138.0     # mm  E340 body height
 DEVICE_D = 27.5      # mm  E340 body depth (reference only)
@@ -53,9 +53,9 @@ OPENING_W = DEVICE_W + FRICTION_CLEAR     # 51.0
 OPENING_H = DEVICE_H + FRICTION_CLEAR     # 139.0
 
 # ─── FRAME ─────────────────────────────────────────────────────
-# BORDER slimmed 11 -> 6 mm so the frame fits the tight gap between the doorbell
-# and the door-frame trim. Every 1 mm off BORDER = 1 mm less reach toward the
-# trim on each side. Frame outer width is now 63 mm (was 73).
+# BORDER slimmed 11 -> 6 mm so the frame also fits where there is little room
+# beside the doorbell. Every 1 mm off BORDER = 1 mm less reach on each side.
+# Frame outer width is now 63 mm (was 73).
 BORDER = 6.0             # mm  visible frame border width (each side)  [SLIM]
 BODY_HEIGHT = 6.0        # mm  Z thickness of frame + plaque (also the side-grip depth)
 OUTER_FILLET = 7.0       # mm  outer corner radius (proportional to the slim border)

@@ -84,7 +84,7 @@ module level_lock_awning() {
                 cube([SIDEWALL_THICKNESS, SIDEWALL_HEIGHT, AWNING_DEPTH - BACK_PLATE_THICKNESS]);
         }
 
-        // 5. CUT CIRCLE for Level Lock Pro (through entire back plate)
+        // 5. CUT CIRCLE for the lock (through entire back plate)
         translate([0, circle_center_y, -0.5])
             cylinder(h=BACK_PLATE_THICKNESS + 1, r=LOCK_RADIUS, center=false);
     }

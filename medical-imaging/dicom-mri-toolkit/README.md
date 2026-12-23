@@ -18,6 +18,15 @@ So this became a side quest: start from raw [DICOM](https://en.wikipedia.org/wik
 
 The annotation style the interactive reports use, demonstrated on the MNI152 standard template (ICBM population average) with a neutral anatomical landmark. Generated for this repo; no patient imaging was involved.
 
+### Template notice
+
+The slices show the ICBM 152 nonlinear template, version 2009a, in the skull-stripped copy that ships with [nilearn](https://nilearn.github.io/). The template comes from the [McConnell Brain Imaging Centre](https://www.mcgill.ca/bic/icbm152-152-nonlinear-atlases-version-2009), under this notice. It also covers the brain picture on the repo's front page (`docs/grid/medical-imaging*.png`).
+
+> Copyright (C) 1993-2004 Louis Collins, McConnell Brain Imaging Centre, Montreal Neurological Institute, McGill University.
+> Permission to use, copy, modify, and distribute this software and its documentation for any purpose and without fee is hereby granted, provided that the above copyright notice appear in all copies. The authors and McGill University make no representations about the suitability of this software for any purpose. It is provided "as is" without express or implied warranty. The authors are not responsible for any data loss, equipment damage, property loss, or injury to subjects or patients resulting from the use or misuse of this software package.
+
+Template papers: Fonov et al., NeuroImage 54 (2011) 313-327, [doi:10.1016/j.neuroimage.2010.07.033](https://doi.org/10.1016/j.neuroimage.2010.07.033); Fonov et al., NeuroImage 47 (2009) S102, [doi:10.1016/S1053-8119(09)70884-5](https://doi.org/10.1016/S1053-8119%2809%2970884-5).
+
 ## The pipeline
 
 ```
@@ -83,7 +92,7 @@ Where it failed or needed human correction: essentially everything with spatial 
 
 ## Privacy and ethics
 
-- The toolkit runs fully locally; no data leaves the machine. This folder ships code only: no DICOM, no images, no derived masks or meshes, no generated reports.
+- The toolkit runs fully locally; no data leaves the machine. This folder ships code and one example picture of a public template: no DICOM, no patient images, no derived masks or meshes, no generated reports.
 - The scripts here are sanitized: paths are CLI arguments, and nothing in the code identifies a person, an institution, or a clinical finding.
 - This is educational tooling for learning how MRI data and its analysis work. It is not a diagnostic tool. Real decisions belong to radiologists and treating physicians, whose reads are the ground truth any such project must measure itself against.
 
