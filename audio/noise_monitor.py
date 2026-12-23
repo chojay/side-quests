@@ -8,13 +8,15 @@ audio track, and produces:
 
   - a windowed RMS level timeline (dBFS) per clip
   - noise-event detection (adaptive baseline + hysteresis + min duration)
-  - a spectrogram per clip (band character: machinery vs broadband)
+  - a spectrogram per clip, one column per second (which bands the noise fills)
   - an hour-bucketed summary across all clips, with events and loud minutes
     inside vs outside a configurable permitted-hours window
 
 DELIBERATELY OUT OF SCOPE: speech. No transcription, no speech-to-text, no
-voice content of any kind is processed or stored. The point is noise levels
-and timing, not what anyone said.
+voice detection. A clip's soundtrack can hold voices all the same, so it is
+only ever held in memory: no audio file is written, and the spectrogram is
+drawn at one column per second, meant to be too coarse to get words back from. The
+point is noise levels and timing, not what anyone said.
 
 CALIBRATION HONESTY: a camera microphone is uncalibrated, has AGC, and sits
 wherever the camera sits. Every level here is relative dBFS (decibels below
@@ -50,16 +52,19 @@ EPS = 1e-10
 
 
 # ----------------------------------------------------------------- extraction
-def extract_audio(path: Path, tmp_dir: Path) -> Path:
-    """Extract mono 16 kHz WAV from a video container via ffmpeg."""
+def extract_audio(path: Path) -> np.ndarray:
+    """Read a video's audio track into memory as float32 mono at SR via ffmpeg.
+
+    The samples come through a pipe, never through a file, so a failed or
+    killed run has no soundtrack to leave behind.
+    """
     if shutil.which("ffmpeg") is None:
         sys.exit("ffmpeg not found on PATH; needed to read video containers. "
                  "brew install ffmpeg, or feed .wav files directly.")
-    out = tmp_dir / (path.stem + ".wav")
-    cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", str(path),
-           "-vn", "-ac", "1", "-ar", str(SR), str(out)]
-    subprocess.run(cmd, check=True)
-    return out
+    cmd = ["ffmpeg", "-loglevel", "error", "-i", str(path),
+           "-vn", "-ac", "1", "-ar", str(SR), "-f", "s16le", "-"]
+    raw = subprocess.run(cmd, check=True, stdout=subprocess.PIPE).stdout
+    return np.frombuffer(raw, dtype="<i2").astype(np.float32) / 32767
 
 
 def load_wav(path: Path):
@@ -98,7 +103,7 @@ def dbfs_timeline(x: np.ndarray):
 def detect_events(t, db, rise_db=12.0, fall_db=6.0, min_dur_s=3.0, merge_gap_s=5.0):
     """Adaptive noise-event detection.
 
-    Baseline = rolling median (5 min). An event opens when level exceeds
+    Baseline = rolling median (5 min each side). An event opens when level exceeds
     baseline + rise_db, closes when it drops under baseline + fall_db
     (hysteresis), must last min_dur_s, and events closer than merge_gap_s
     are merged. Returns list of (t_start, t_end, peak_db, mean_db).
@@ -146,6 +151,20 @@ def spectrogram_arrays(x: np.ndarray, nfft=1024, hop=512):
     return t, f, s_db
 
 
+def per_second(spec, n):
+    """Average a spectrogram's power into n one-second columns.
+
+    Drawn at full resolution, the picture of a clip of a minute or two keeps
+    enough detail to rebuild understandable speech from the PNG alone.
+    """
+    t, f, s_db = spec
+    if n == 0:
+        return np.array([]), f, np.zeros((len(f), 0))
+    second, power = t.astype(int), 10 ** (s_db / 10)
+    cols = [power[:, second == i].mean(axis=1) for i in range(n)]
+    return np.arange(n) + 0.5, f, 10 * np.log10(np.stack(cols, axis=1))
+
+
 # ----------------------------------------------------------------- timestamps
 def clip_start_time(path: Path, ts_regex: str):
     m = re.search(ts_regex, path.name)
@@ -185,7 +204,7 @@ def plot_clip(t, db, events, spec, out_png: Path, title: str):
     st, f, s_db = spec
     if s_db.size:
         ax2.imshow(s_db, origin="lower", aspect="auto",
-                   extent=[st[0], st[-1], f[0], f[-1]],
+                   extent=[0, len(st), f[0], f[-1]],
                    cmap="magma", vmin=np.percentile(s_db, 20),
                    vmax=np.percentile(s_db, 99.5))
     ax2.set_ylabel("frequency (Hz)")
@@ -197,10 +216,8 @@ def plot_clip(t, db, events, spec, out_png: Path, title: str):
 
 def run(args):
     inp, out = Path(args.input), Path(args.out)
-    tmp = out / "tmp"
     plots = out / "plots"
-    for p in (out, tmp, plots):
-        p.mkdir(parents=True, exist_ok=True)
+    plots.mkdir(parents=True, exist_ok=True)
     win = parse_window(args.permitted)
 
     clips = sorted(p for p in inp.iterdir()
@@ -210,11 +227,10 @@ def run(args):
 
     rows, hour_stats = [], {}
     for clip in clips:
-        wav = clip if clip.suffix.lower() in AUDIO_EXTS else extract_audio(clip, tmp)
-        x = load_wav(wav)
+        x = load_wav(clip) if clip.suffix.lower() in AUDIO_EXTS else extract_audio(clip)
         t, db = dbfs_timeline(x)
         events = detect_events(t, db, rise_db=args.threshold_db)
-        spec = spectrogram_arrays(x)
+        spec = per_second(spectrogram_arrays(x), len(x) // SR)
         start = clip_start_time(clip, args.ts_regex)
         plot_clip(t, db, events, spec, plots / (clip.stem + ".png"),
                   f"{clip.name}  ({start:%Y-%m-%d %H:%M})")
