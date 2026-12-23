@@ -1,0 +1,1794 @@
+{
+ "n_test": 381,
+ "zero_shot_minus_human_label_models": {
+  "openai/gpt-audio minus finetune_wavlm": [
+   0.18046937462413848,
+   0.106112370918681,
+   0.2591745192712044
+  ],
+  "openai/gpt-audio minus probe_hubert_human": [
+   0.15828759815546856,
+   0.07946822876694773,
+   0.2391846677459339
+  ],
+  "openai/gpt-audio minus probe_wavlm_human": [
+   0.1666627960433662,
+   0.09236881606737803,
+   0.242844142317442
+  ],
+  "google/gemini-4-neon minus finetune_wavlm": [
+   0.18957516915106953,
+   0.11875542232614933,
+   0.260676300195032
+  ],
+  "google/gemini-4-neon minus probe_hubert_human": [
+   0.1673933926823996,
+   0.09185655641879516,
+   0.2434887085287195
+  ],
+  "google/gemini-4-neon minus probe_wavlm_human": [
+   0.17576859057029726,
+   0.11204604956008193,
+   0.246151234192364
+  ],
+  "meta/muse-wonder minus finetune_wavlm": [
+   0.21946514525659022,
+   0.14720934204382455,
+   0.290465936330624
+  ],
+  "meta/muse-wonder minus probe_hubert_human": [
+   0.1972833687879203,
+   0.12136270312337903,
+   0.26990273885960997
+  ],
+  "meta/muse-wonder minus probe_wavlm_human": [
+   0.20565856667581794,
+   0.13681462940036365,
+   0.2773938877226852
+  ]
+ },
+ "class_counts": {
+  "babbling": 35,
+  "cry": 35,
+  "laughter": 49,
+  "child_speech": 142,
+  "other": 120
+ },
+ "systems": {
+  "google/gemini-3.5-flash-lite": {
+   "kind": "zero-shot listener",
+   "n_answered": 381,
+   "mean_stated_confidence": 0.958766404199475,
+   "accuracy_of_valid_answers": 0.6089238845144357,
+   "usd_per_1000": 0.24450262467191605,
+   "median_latency_s": 1.41,
+   "confidence_ece": 0.35509186351706035,
+   "macro_f1": 0.531487761312418,
+   "ci": [
+    0.47445983955159277,
+    0.5868124632695534
+   ],
+   "balanced_accuracy": 0.5793216441506179,
+   "invalid_rate": 0.0,
+   "kappa_vs_label": 0.49315655551091464,
+   "per_class": {
+    "babbling": {
+     "precision": 0.42857142857142855,
+     "recall": 0.34285714285714286,
+     "f1": 0.38095238095238093,
+     "support": 35
+    },
+    "cry": {
+     "precision": 0.5,
+     "recall": 0.3142857142857143,
+     "f1": 0.38596491228070173,
+     "support": 35
+    },
+    "laughter": {
+     "precision": 0.34558823529411764,
+     "recall": 0.9591836734693877,
+     "f1": 0.5081081081081081,
+     "support": 49
+    },
+    "child_speech": {
+     "precision": 0.8852459016393442,
+     "recall": 0.38028169014084506,
+     "f1": 0.5320197044334976,
+     "support": 142
+    },
+    "other": {
+     "precision": 0.8059701492537313,
+     "recall": 0.9,
+     "f1": 0.8503937007874016,
+     "support": 120
+    }
+   },
+   "confusion": [
+    [
+     12,
+     8,
+     10,
+     3,
+     2,
+     0
+    ],
+    [
+     3,
+     11,
+     19,
+     0,
+     2,
+     0
+    ],
+    [
+     1,
+     1,
+     47,
+     0,
+     0,
+     0
+    ],
+    [
+     11,
+     1,
+     54,
+     54,
+     22,
+     0
+    ],
+    [
+     1,
+     1,
+     6,
+     4,
+     108,
+     0
+    ]
+   ]
+  },
+  "google/gemini-4-neon": {
+   "kind": "zero-shot listener",
+   "n_answered": 381,
+   "mean_stated_confidence": 0.9343048128342245,
+   "accuracy_of_valid_answers": 0.7700534759358288,
+   "usd_per_1000": 9.375811023622047,
+   "median_latency_s": 6.65,
+   "confidence_ece": 0.16425133689839563,
+   "macro_f1": 0.7092456599286383,
+   "ci": [
+    0.6532037532708984,
+    0.7598807007093464
+   ],
+   "balanced_accuracy": 0.7211339465363611,
+   "invalid_rate": 0.01837270341207349,
+   "kappa_vs_label": 0.6873669579416997,
+   "per_class": {
+    "babbling": {
+     "precision": 0.5185185185185185,
+     "recall": 0.4,
+     "f1": 0.45161290322580644,
+     "support": 35
+    },
+    "cry": {
+     "precision": 0.6,
+     "recall": 0.7714285714285715,
+     "f1": 0.675,
+     "support": 35
+    },
+    "laughter": {
+     "precision": 0.7288135593220338,
+     "recall": 0.8775510204081632,
+     "f1": 0.7962962962962963,
+     "support": 49
+    },
+    "child_speech": {
+     "precision": 0.7816901408450704,
+     "recall": 0.7816901408450704,
+     "f1": 0.7816901408450704,
+     "support": 142
+    },
+    "other": {
+     "precision": 0.9207920792079208,
+     "recall": 0.775,
+     "f1": 0.8416289592760181,
+     "support": 120
+    }
+   },
+   "confusion": [
+    [
+     14,
+     9,
+     5,
+     5,
+     1,
+     1
+    ],
+    [
+     3,
+     27,
+     2,
+     1,
+     1,
+     1
+    ],
+    [
+     2,
+     1,
+     43,
+     2,
+     1,
+     0
+    ],
+    [
+     8,
+     6,
+     9,
+     111,
+     5,
+     3
+    ],
+    [
+     0,
+     2,
+     0,
+     23,
+     93,
+     2
+    ]
+   ]
+  },
+  "meta/muse-wonder": {
+   "kind": "zero-shot listener",
+   "n_answered": 381,
+   "mean_stated_confidence": 0.8640682414698164,
+   "accuracy_of_valid_answers": 0.7900262467191601,
+   "usd_per_1000": 14.548472440944883,
+   "median_latency_s": 9.66,
+   "confidence_ece": 0.07404199475065623,
+   "macro_f1": 0.739135636034159,
+   "ci": [
+    0.6859762688103638,
+    0.7869091078256275
+   ],
+   "balanced_accuracy": 0.7713011401743797,
+   "invalid_rate": 0.0,
+   "kappa_vs_label": 0.7182577830363085,
+   "per_class": {
+    "babbling": {
+     "precision": 0.5,
+     "recall": 0.4857142857142857,
+     "f1": 0.49275362318840576,
+     "support": 35
+    },
+    "cry": {
+     "precision": 0.5849056603773585,
+     "recall": 0.8857142857142857,
+     "f1": 0.7045454545454545,
+     "support": 35
+    },
+    "laughter": {
+     "precision": 0.7777777777777778,
+     "recall": 0.8571428571428571,
+     "f1": 0.8155339805825242,
+     "support": 49
+    },
+    "child_speech": {
+     "precision": 0.8938053097345132,
+     "recall": 0.7112676056338029,
+     "f1": 0.7921568627450981,
+     "support": 142
+    },
+    "other": {
+     "precision": 0.8661417322834646,
+     "recall": 0.9166666666666666,
+     "f1": 0.8906882591093117,
+     "support": 120
+    }
+   },
+   "confusion": [
+    [
+     17,
+     10,
+     4,
+     4,
+     0,
+     0
+    ],
+    [
+     3,
+     31,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     1,
+     42,
+     1,
+     3,
+     0
+    ],
+    [
+     12,
+     8,
+     7,
+     101,
+     14,
+     0
+    ],
+    [
+     0,
+     3,
+     0,
+     7,
+     110,
+     0
+    ]
+   ]
+  },
+  "mistralai/voxtral-small-24b-2507": {
+   "kind": "zero-shot listener",
+   "n_answered": 381,
+   "mean_stated_confidence": 0.9002645502645504,
+   "accuracy_of_valid_answers": 0.4973544973544973,
+   "usd_per_1000": 1.0326762729658792,
+   "median_latency_s": 1.29,
+   "confidence_ece": 0.4029100529100531,
+   "macro_f1": 0.3693837781965077,
+   "ci": [
+    0.3112427156845394,
+    0.42871272442357655
+   ],
+   "balanced_accuracy": 0.37075931781163174,
+   "invalid_rate": 0.007874015748031496,
+   "kappa_vs_label": 0.2853873554755129,
+   "per_class": {
+    "babbling": {
+     "precision": 1.0,
+     "recall": 0.08571428571428572,
+     "f1": 0.15789473684210528,
+     "support": 35
+    },
+    "cry": {
+     "precision": 0.7142857142857143,
+     "recall": 0.14285714285714285,
+     "f1": 0.23809523809523808,
+     "support": 35
+    },
+    "laughter": {
+     "precision": 0.3090909090909091,
+     "recall": 0.3469387755102041,
+     "f1": 0.3269230769230769,
+     "support": 49
+    },
+    "child_speech": {
+     "precision": 0.6966292134831461,
+     "recall": 0.43661971830985913,
+     "f1": 0.5367965367965368,
+     "support": 142
+    },
+    "other": {
+     "precision": 0.45089285714285715,
+     "recall": 0.8416666666666667,
+     "f1": 0.5872093023255814,
+     "support": 120
+    }
+   },
+   "confusion": [
+    [
+     3,
+     1,
+     3,
+     7,
+     20,
+     1
+    ],
+    [
+     0,
+     5,
+     12,
+     2,
+     16,
+     0
+    ],
+    [
+     0,
+     0,
+     17,
+     3,
+     29,
+     0
+    ],
+    [
+     0,
+     1,
+     19,
+     62,
+     58,
+     2
+    ],
+    [
+     0,
+     0,
+     4,
+     15,
+     101,
+     0
+    ]
+   ]
+  },
+  "openai/gpt-audio-mini": {
+   "kind": "zero-shot listener",
+   "n_answered": 381,
+   "mean_stated_confidence": 0.8992063492063495,
+   "accuracy_of_valid_answers": 0.6878306878306878,
+   "usd_per_1000": 0.3438740157480315,
+   "median_latency_s": 1.38,
+   "confidence_ece": 0.2113756613756618,
+   "macro_f1": 0.6163910123192005,
+   "ci": [
+    0.5554308449683973,
+    0.6719303324708606
+   ],
+   "balanced_accuracy": 0.6517917025965316,
+   "invalid_rate": 0.007874015748031496,
+   "kappa_vs_label": 0.5806594150441395,
+   "per_class": {
+    "babbling": {
+     "precision": 0.7272727272727273,
+     "recall": 0.22857142857142856,
+     "f1": 0.34782608695652173,
+     "support": 35
+    },
+    "cry": {
+     "precision": 0.46774193548387094,
+     "recall": 0.8285714285714286,
+     "f1": 0.5979381443298969,
+     "support": 35
+    },
+    "laughter": {
+     "precision": 0.6065573770491803,
+     "recall": 0.7551020408163265,
+     "f1": 0.6727272727272727,
+     "support": 49
+    },
+    "child_speech": {
+     "precision": 0.8247422680412371,
+     "recall": 0.5633802816901409,
+     "f1": 0.6694560669456068,
+     "support": 142
+    },
+    "other": {
+     "precision": 0.7210884353741497,
+     "recall": 0.8833333333333333,
+     "f1": 0.7940074906367042,
+     "support": 120
+    }
+   },
+   "confusion": [
+    [
+     8,
+     13,
+     3,
+     8,
+     3,
+     0
+    ],
+    [
+     0,
+     29,
+     2,
+     1,
+     3,
+     0
+    ],
+    [
+     1,
+     7,
+     37,
+     2,
+     2,
+     0
+    ],
+    [
+     2,
+     11,
+     16,
+     80,
+     33,
+     0
+    ],
+    [
+     0,
+     2,
+     3,
+     6,
+     106,
+     3
+    ]
+   ]
+  },
+  "openai/gpt-audio": {
+   "kind": "zero-shot listener",
+   "n_answered": 381,
+   "mean_stated_confidence": 0.9365354330708662,
+   "accuracy_of_valid_answers": 0.7637795275590551,
+   "usd_per_1000": 4.349406824146982,
+   "median_latency_s": 1.35,
+   "confidence_ece": 0.17800524934383216,
+   "macro_f1": 0.7001398654017073,
+   "ci": [
+    0.6428562909524741,
+    0.7534195624920161
+   ],
+   "balanced_accuracy": 0.7233697422631025,
+   "invalid_rate": 0.0,
+   "kappa_vs_label": 0.679709319160463,
+   "per_class": {
+    "babbling": {
+     "precision": 0.5714285714285714,
+     "recall": 0.34285714285714286,
+     "f1": 0.42857142857142855,
+     "support": 35
+    },
+    "cry": {
+     "precision": 0.6170212765957447,
+     "recall": 0.8285714285714286,
+     "f1": 0.7073170731707318,
+     "support": 35
+    },
+    "laughter": {
+     "precision": 0.640625,
+     "recall": 0.8367346938775511,
+     "f1": 0.7256637168141593,
+     "support": 49
+    },
+    "child_speech": {
+     "precision": 0.8373983739837398,
+     "recall": 0.7253521126760564,
+     "f1": 0.7773584905660378,
+     "support": 142
+    },
+    "other": {
+     "precision": 0.8412698412698413,
+     "recall": 0.8833333333333333,
+     "f1": 0.8617886178861788,
+     "support": 120
+    }
+   },
+   "confusion": [
+    [
+     12,
+     8,
+     5,
+     9,
+     1,
+     0
+    ],
+    [
+     1,
+     29,
+     3,
+     0,
+     2,
+     0
+    ],
+    [
+     1,
+     1,
+     41,
+     2,
+     4,
+     0
+    ],
+    [
+     7,
+     6,
+     13,
+     103,
+     13,
+     0
+    ],
+    [
+     0,
+     3,
+     2,
+     9,
+     106,
+     0
+    ]
+   ]
+  },
+  "S1v panel vote": {
+   "kind": "panel vote",
+   "members": [
+    "openai/gpt-audio",
+    "google/gemini-4-neon",
+    "meta/muse-wonder"
+   ],
+   "macro_f1": 0.7373128288258066,
+   "ci": [
+    0.6819204825193632,
+    0.7882258152266712
+   ],
+   "balanced_accuracy": 0.7610860400498226,
+   "invalid_rate": 0.0,
+   "kappa_vs_label": 0.7296484757947808,
+   "per_class": {
+    "babbling": {
+     "precision": 0.56,
+     "recall": 0.4,
+     "f1": 0.4666666666666667,
+     "support": 35
+    },
+    "cry": {
+     "precision": 0.6078431372549019,
+     "recall": 0.8857142857142857,
+     "f1": 0.7209302325581395,
+     "support": 35
+    },
+    "laughter": {
+     "precision": 0.7321428571428571,
+     "recall": 0.8367346938775511,
+     "f1": 0.7809523809523811,
+     "support": 49
+    },
+    "child_speech": {
+     "precision": 0.873015873015873,
+     "recall": 0.7746478873239436,
+     "f1": 0.8208955223880596,
+     "support": 142
+    },
+    "other": {
+     "precision": 0.8861788617886179,
+     "recall": 0.9083333333333333,
+     "f1": 0.897119341563786,
+     "support": 120
+    }
+   },
+   "confusion": [
+    [
+     14,
+     11,
+     4,
+     5,
+     1,
+     0
+    ],
+    [
+     2,
+     31,
+     1,
+     0,
+     1,
+     0
+    ],
+    [
+     2,
+     1,
+     41,
+     2,
+     3,
+     0
+    ],
+    [
+     7,
+     6,
+     10,
+     110,
+     9,
+     0
+    ],
+    [
+     0,
+     2,
+     0,
+     9,
+     109,
+     0
+    ]
+   ]
+  },
+  "distill_wavlm_gemini-4-neon": {
+   "kind": "trained",
+   "encoder": "wavlm",
+   "train_labels": "gemini-4-neon",
+   "layer": 1,
+   "C": 0.03,
+   "ece": 0.09437415473104463,
+   "n_train": 363,
+   "macro_f1": 0.5103799080607854,
+   "ci": [
+    0.4623322350347233,
+    0.5564236409201514
+   ],
+   "balanced_accuracy": 0.5309346555523617,
+   "invalid_rate": 0.0,
+   "kappa_vs_label": 0.5132744212851791,
+   "per_class": {
+    "babbling": {
+     "precision": 0.2,
+     "recall": 0.02857142857142857,
+     "f1": 0.049999999999999996,
+     "support": 35
+    },
+    "cry": {
+     "precision": 0.3333333333333333,
+     "recall": 0.42857142857142855,
+     "f1": 0.375,
+     "support": 35
+    },
+    "laughter": {
+     "precision": 0.6226415094339622,
+     "recall": 0.673469387755102,
+     "f1": 0.6470588235294118,
+     "support": 49
+    },
+    "child_speech": {
+     "precision": 0.6842105263157895,
+     "recall": 0.7323943661971831,
+     "f1": 0.7074829931972789,
+     "support": 142
+    },
+    "other": {
+     "precision": 0.753968253968254,
+     "recall": 0.7916666666666666,
+     "f1": 0.7723577235772358,
+     "support": 120
+    }
+   },
+   "confusion": [
+    [
+     1,
+     13,
+     3,
+     13,
+     5,
+     0
+    ],
+    [
+     1,
+     15,
+     5,
+     11,
+     3,
+     0
+    ],
+    [
+     0,
+     3,
+     33,
+     5,
+     8,
+     0
+    ],
+    [
+     3,
+     11,
+     9,
+     104,
+     15,
+     0
+    ],
+    [
+     0,
+     3,
+     3,
+     19,
+     95,
+     0
+    ]
+   ]
+  },
+  "distill_wavlm_gpt-audio-mini": {
+   "kind": "trained",
+   "encoder": "wavlm",
+   "train_labels": "gpt-audio-mini",
+   "layer": 8,
+   "C": 0.1,
+   "ece": 0.24653848168731046,
+   "n_train": 368,
+   "macro_f1": 0.4376087654609491,
+   "ci": [
+    0.3903670647920412,
+    0.48678573893744076
+   ],
+   "balanced_accuracy": 0.494938679697231,
+   "invalid_rate": 0.0,
+   "kappa_vs_label": 0.3716948618651448,
+   "per_class": {
+    "babbling": {
+     "precision": 0.3333333333333333,
+     "recall": 0.02857142857142857,
+     "f1": 0.05263157894736842,
+     "support": 35
+    },
+    "cry": {
+     "precision": 0.3387096774193548,
+     "recall": 0.6,
+     "f1": 0.43298969072164945,
+     "support": 35
+    },
+    "laughter": {
+     "precision": 0.532258064516129,
+     "recall": 0.673469387755102,
+     "f1": 0.5945945945945945,
+     "support": 49
+    },
+    "child_speech": {
+     "precision": 0.7230769230769231,
+     "recall": 0.33098591549295775,
+     "f1": 0.4541062801932368,
+     "support": 142
+    },
+    "other": {
+     "precision": 0.5343915343915344,
+     "recall": 0.8416666666666667,
+     "f1": 0.6537216828478964,
+     "support": 120
+    }
+   },
+   "confusion": [
+    [
+     1,
+     13,
+     4,
+     9,
+     8,
+     0
+    ],
+    [
+     0,
+     21,
+     4,
+     3,
+     7,
+     0
+    ],
+    [
+     0,
+     1,
+     33,
+     2,
+     13,
+     0
+    ],
+    [
+     2,
+     21,
+     12,
+     47,
+     60,
+     0
+    ],
+    [
+     0,
+     6,
+     9,
+     4,
+     101,
+     0
+    ]
+   ]
+  },
+  "distill_wavlm_gpt-audio": {
+   "kind": "trained",
+   "encoder": "wavlm",
+   "train_labels": "gpt-audio",
+   "layer": 6,
+   "C": 0.01,
+   "ece": 0.06667790567781043,
+   "n_train": 371,
+   "macro_f1": 0.5121994437555752,
+   "ci": [
+    0.4533480320096958,
+    0.5681513006518812
+   ],
+   "balanced_accuracy": 0.5187769473986779,
+   "invalid_rate": 0.0,
+   "kappa_vs_label": 0.4549304237522533,
+   "per_class": {
+    "babbling": {
+     "precision": 0.45454545454545453,
+     "recall": 0.14285714285714285,
+     "f1": 0.21739130434782608,
+     "support": 35
+    },
+    "cry": {
+     "precision": 0.40540540540540543,
+     "recall": 0.42857142857142855,
+     "f1": 0.4166666666666667,
+     "support": 35
+    },
+    "laughter": {
+     "precision": 0.6,
+     "recall": 0.6122448979591837,
+     "f1": 0.6060606060606062,
+     "support": 49
+    },
+    "child_speech": {
+     "precision": 0.7524752475247525,
+     "recall": 0.5352112676056338,
+     "f1": 0.625514403292181,
+     "support": 142
+    },
+    "other": {
+     "precision": 0.5769230769230769,
+     "recall": 0.875,
+     "f1": 0.695364238410596,
+     "support": 120
+    }
+   },
+   "confusion": [
+    [
+     5,
+     10,
+     5,
+     6,
+     9,
+     0
+    ],
+    [
+     0,
+     15,
+     5,
+     5,
+     10,
+     0
+    ],
+    [
+     1,
+     2,
+     30,
+     4,
+     12,
+     0
+    ],
+    [
+     4,
+     7,
+     9,
+     76,
+     46,
+     0
+    ],
+    [
+     1,
+     3,
+     1,
+     10,
+     105,
+     0
+    ]
+   ]
+  },
+  "distill_wavlm_muse-wonder": {
+   "kind": "trained",
+   "encoder": "wavlm",
+   "train_labels": "muse-wonder",
+   "layer": 8,
+   "C": 0.1,
+   "ece": 0.1741846967244086,
+   "n_train": 371,
+   "macro_f1": 0.510430543479971,
+   "ci": [
+    0.45548931695267725,
+    0.5633252555716806
+   ],
+   "balanced_accuracy": 0.5264362364664176,
+   "invalid_rate": 0.0,
+   "kappa_vs_label": 0.4541036110278694,
+   "per_class": {
+    "babbling": {
+     "precision": 0.3125,
+     "recall": 0.14285714285714285,
+     "f1": 0.196078431372549,
+     "support": 35
+    },
+    "cry": {
+     "precision": 0.3050847457627119,
+     "recall": 0.5142857142857142,
+     "f1": 0.38297872340425526,
+     "support": 35
+    },
+    "laughter": {
+     "precision": 0.6818181818181818,
+     "recall": 0.6122448979591837,
+     "f1": 0.6451612903225806,
+     "support": 49
+    },
+    "child_speech": {
+     "precision": 0.7551020408163265,
+     "recall": 0.5211267605633803,
+     "f1": 0.6166666666666667,
+     "support": 142
+    },
+    "other": {
+     "precision": 0.6158536585365854,
+     "recall": 0.8416666666666667,
+     "f1": 0.7112676056338028,
+     "support": 120
+    }
+   },
+   "confusion": [
+    [
+     5,
+     14,
+     2,
+     7,
+     7,
+     0
+    ],
+    [
+     2,
+     18,
+     2,
+     2,
+     11,
+     0
+    ],
+    [
+     0,
+     3,
+     30,
+     4,
+     12,
+     0
+    ],
+    [
+     7,
+     21,
+     7,
+     74,
+     33,
+     0
+    ],
+    [
+     2,
+     3,
+     3,
+     11,
+     101,
+     0
+    ]
+   ]
+  },
+  "distill_wavlm_panel": {
+   "kind": "trained",
+   "encoder": "wavlm",
+   "train_labels": "panel",
+   "layer": 7,
+   "C": 0.01,
+   "ece": 0.04598517234869828,
+   "n_train": 371,
+   "macro_f1": 0.5485079305977818,
+   "ci": [
+    0.4915163796946026,
+    0.6021278522728726
+   ],
+   "balanced_accuracy": 0.5589450991664271,
+   "invalid_rate": 0.0,
+   "kappa_vs_label": 0.5196194551637182,
+   "per_class": {
+    "babbling": {
+     "precision": 0.4,
+     "recall": 0.11428571428571428,
+     "f1": 0.17777777777777776,
+     "support": 35
+    },
+    "cry": {
+     "precision": 0.4418604651162791,
+     "recall": 0.5428571428571428,
+     "f1": 0.48717948717948717,
+     "support": 35
+    },
+    "laughter": {
+     "precision": 0.6458333333333334,
+     "recall": 0.6326530612244898,
+     "f1": 0.6391752577319587,
+     "support": 49
+    },
+    "child_speech": {
+     "precision": 0.768595041322314,
+     "recall": 0.6549295774647887,
+     "f1": 0.7072243346007605,
+     "support": 142
+    },
+    "other": {
+     "precision": 0.6415094339622641,
+     "recall": 0.85,
+     "f1": 0.7311827956989247,
+     "support": 120
+    }
+   },
+   "confusion": [
+    [
+     4,
+     10,
+     4,
+     10,
+     7,
+     0
+    ],
+    [
+     0,
+     19,
+     3,
+     3,
+     10,
+     0
+    ],
+    [
+     0,
+     2,
+     31,
+     3,
+     13,
+     0
+    ],
+    [
+     4,
+     9,
+     9,
+     93,
+     27,
+     0
+    ],
+    [
+     2,
+     3,
+     1,
+     12,
+     102,
+     0
+    ]
+   ]
+  },
+  "finetune_wavlm": {
+   "kind": "trained",
+   "encoder": "wavlm",
+   "ece": 0.13803213302857611,
+   "macro_f1": 0.5196704907775688,
+   "ci": [
+    0.4651142471741847,
+    0.5719408708878545
+   ],
+   "balanced_accuracy": 0.5558594423684966,
+   "invalid_rate": 0.0,
+   "kappa_vs_label": 0.41358991639496556,
+   "per_class": {
+    "babbling": {
+     "precision": 0.3076923076923077,
+     "recall": 0.34285714285714286,
+     "f1": 0.3243243243243243,
+     "support": 35
+    },
+    "cry": {
+     "precision": 0.35,
+     "recall": 0.6,
+     "f1": 0.4421052631578947,
+     "support": 35
+    },
+    "laughter": {
+     "precision": 0.5441176470588235,
+     "recall": 0.7551020408163265,
+     "f1": 0.6324786324786325,
+     "support": 49
+    },
+    "child_speech": {
+     "precision": 0.6030534351145038,
+     "recall": 0.5563380281690141,
+     "f1": 0.5787545787545787,
+     "support": 142
+    },
+    "other": {
+     "precision": 0.7590361445783133,
+     "recall": 0.525,
+     "f1": 0.6206896551724138,
+     "support": 120
+    }
+   },
+   "confusion": [
+    [
+     12,
+     9,
+     6,
+     5,
+     3,
+     0
+    ],
+    [
+     1,
+     21,
+     1,
+     7,
+     5,
+     0
+    ],
+    [
+     1,
+     1,
+     37,
+     8,
+     2,
+     0
+    ],
+    [
+     19,
+     18,
+     16,
+     79,
+     10,
+     0
+    ],
+    [
+     6,
+     11,
+     8,
+     32,
+     63,
+     0
+    ]
+   ]
+  },
+  "probe_hubert_human": {
+   "kind": "trained",
+   "encoder": "hubert",
+   "train_labels": "human",
+   "layer": 5,
+   "C": 0.01,
+   "ece": 0.07364924420209071,
+   "n_train": 371,
+   "macro_f1": 0.5418522672462387,
+   "ci": [
+    0.47892193415657586,
+    0.6030295815747657
+   ],
+   "balanced_accuracy": 0.5204263677301906,
+   "invalid_rate": 0.0,
+   "kappa_vs_label": 0.47084361220644505,
+   "per_class": {
+    "babbling": {
+     "precision": 0.4074074074074074,
+     "recall": 0.3142857142857143,
+     "f1": 0.3548387096774193,
+     "support": 35
+    },
+    "cry": {
+     "precision": 0.5714285714285714,
+     "recall": 0.34285714285714286,
+     "f1": 0.42857142857142855,
+     "support": 35
+    },
+    "laughter": {
+     "precision": 0.7586206896551724,
+     "recall": 0.4489795918367347,
+     "f1": 0.564102564102564,
+     "support": 49
+    },
+    "child_speech": {
+     "precision": 0.7310924369747899,
+     "recall": 0.6126760563380281,
+     "f1": 0.6666666666666666,
+     "support": 142
+    },
+    "other": {
+     "precision": 0.572972972972973,
+     "recall": 0.8833333333333333,
+     "f1": 0.6950819672131149,
+     "support": 120
+    }
+   },
+   "confusion": [
+    [
+     11,
+     4,
+     3,
+     6,
+     11,
+     0
+    ],
+    [
+     2,
+     12,
+     0,
+     10,
+     11,
+     0
+    ],
+    [
+     1,
+     1,
+     22,
+     5,
+     20,
+     0
+    ],
+    [
+     13,
+     2,
+     3,
+     87,
+     37,
+     0
+    ],
+    [
+     0,
+     2,
+     1,
+     11,
+     106,
+     0
+    ]
+   ]
+  },
+  "probe_wavlm_human": {
+   "kind": "trained",
+   "encoder": "wavlm",
+   "train_labels": "human",
+   "layer": 6,
+   "C": 0.03,
+   "ece": 0.09795813970365552,
+   "n_train": 371,
+   "macro_f1": 0.533477069358341,
+   "ci": [
+    0.47341825284564487,
+    0.5872815666028902
+   ],
+   "balanced_accuracy": 0.5332930918846411,
+   "invalid_rate": 0.0,
+   "kappa_vs_label": 0.45516274753061275,
+   "per_class": {
+    "babbling": {
+     "precision": 0.2857142857142857,
+     "recall": 0.22857142857142856,
+     "f1": 0.25396825396825395,
+     "support": 35
+    },
+    "cry": {
+     "precision": 0.4473684210526316,
+     "recall": 0.4857142857142857,
+     "f1": 0.4657534246575342,
+     "support": 35
+    },
+    "laughter": {
+     "precision": 0.7368421052631579,
+     "recall": 0.5714285714285714,
+     "f1": 0.6436781609195403,
+     "support": 49
+    },
+    "child_speech": {
+     "precision": 0.7448979591836735,
+     "recall": 0.5140845070422535,
+     "f1": 0.6083333333333334,
+     "support": 142
+    },
+    "other": {
+     "precision": 0.5810055865921788,
+     "recall": 0.8666666666666667,
+     "f1": 0.6956521739130435,
+     "support": 120
+    }
+   },
+   "confusion": [
+    [
+     8,
+     9,
+     4,
+     5,
+     9,
+     0
+    ],
+    [
+     3,
+     17,
+     0,
+     6,
+     9,
+     0
+    ],
+    [
+     1,
+     0,
+     28,
+     4,
+     16,
+     0
+    ],
+    [
+     16,
+     8,
+     4,
+     73,
+     41,
+     0
+    ],
+    [
+     0,
+     4,
+     2,
+     10,
+     104,
+     0
+    ]
+   ]
+  },
+  "S0 majority class": {
+   "kind": "baseline",
+   "macro_f1": 0.10860420650095601,
+   "ci": [
+    0.09820285242809995,
+    0.11933701657458562
+   ],
+   "balanced_accuracy": 0.2,
+   "invalid_rate": 0.0,
+   "kappa_vs_label": 0.0,
+   "per_class": {
+    "babbling": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 35
+    },
+    "cry": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 35
+    },
+    "laughter": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 49
+    },
+    "child_speech": {
+     "precision": 0.37270341207349084,
+     "recall": 1.0,
+     "f1": 0.5430210325047801,
+     "support": 142
+    },
+    "other": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 120
+    }
+   },
+   "confusion": [
+    [
+     0,
+     0,
+     0,
+     35,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     35,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     49,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     142,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     120,
+     0,
+     0
+    ]
+   ]
+  },
+  "S0 stratified random": {
+   "kind": "baseline",
+   "macro_f1": 0.1834764214805036,
+   "ci": [
+    0.144030848010296,
+    0.22164162771049267
+   ],
+   "balanced_accuracy": 0.1868851202452812,
+   "invalid_rate": 0.0,
+   "kappa_vs_label": -0.026914915986466094,
+   "per_class": {
+    "babbling": {
+     "precision": 0.1282051282051282,
+     "recall": 0.14285714285714285,
+     "f1": 0.13513513513513511,
+     "support": 35
+    },
+    "cry": {
+     "precision": 0.10344827586206896,
+     "recall": 0.08571428571428572,
+     "f1": 0.09375,
+     "support": 35
+    },
+    "laughter": {
+     "precision": 0.02857142857142857,
+     "recall": 0.02040816326530612,
+     "f1": 0.023809523809523805,
+     "support": 49
+    },
+    "child_speech": {
+     "precision": 0.35714285714285715,
+     "recall": 0.352112676056338,
+     "f1": 0.35460992907801414,
+     "support": 142
+    },
+    "other": {
+     "precision": 0.2898550724637681,
+     "recall": 0.3333333333333333,
+     "f1": 0.31007751937984496,
+     "support": 120
+    }
+   },
+   "confusion": [
+    [
+     5,
+     3,
+     2,
+     12,
+     13,
+     0
+    ],
+    [
+     3,
+     3,
+     4,
+     14,
+     11,
+     0
+    ],
+    [
+     6,
+     4,
+     1,
+     17,
+     21,
+     0
+    ],
+    [
+     14,
+     8,
+     17,
+     50,
+     53,
+     0
+    ],
+    [
+     11,
+     11,
+     11,
+     47,
+     40,
+     0
+    ]
+   ]
+  }
+ },
+ "controls": {
+  "google/gemini-3.5-flash-lite": {
+   "n": 20,
+   "child_class_rate": 0.0,
+   "labels": {
+    "other": 20
+   }
+  },
+  "google/gemini-4-neon": {
+   "n": 20,
+   "child_class_rate": 0.15,
+   "labels": {
+    "babbling": 1,
+    "laughter": 2,
+    "other": 17
+   }
+  },
+  "meta/muse-wonder": {
+   "n": 20,
+   "child_class_rate": 0.1,
+   "labels": {
+    "babbling": 2,
+    "other": 18
+   }
+  },
+  "mistralai/voxtral-small-24b-2507": {
+   "n": 20,
+   "child_class_rate": 0.0,
+   "labels": {
+    "other": 20
+   }
+  },
+  "openai/gpt-audio-mini": {
+   "n": 20,
+   "child_class_rate": 0.0,
+   "labels": {
+    "other": 20
+   }
+  },
+  "openai/gpt-audio": {
+   "n": 20,
+   "child_class_rate": 0.05,
+   "labels": {
+    "child_speech": 1,
+    "invalid": 8,
+    "other": 11
+   }
+  }
+ },
+ "hypotheses": {
+  "H1": {
+   "best_listener": "meta/muse-wonder",
+   "s2": "probe_wavlm_human",
+   "diff": [
+    0.20565856667581794,
+    0.13681462940036365,
+    0.2773938877226852
+   ],
+   "supported": false
+  },
+  "H2": {
+   "best_listener": "meta/muse-wonder",
+   "diff": [
+    -0.0018228072083523728,
+    -0.041312225187917245,
+    0.03490082181075051
+   ],
+   "supported": false
+  },
+  "H3": {
+   "s2": "probe_wavlm_human",
+   "s4": "distill_wavlm_panel",
+   "diff_s2_minus_s4": [
+    -0.015030861239440751,
+    -0.0705333554187577,
+    0.03951741533877636
+   ],
+   "supported": true
+  },
+  "H4": {
+   "mean_recall": {
+    "babbling": 0.40952380952380957,
+    "cry": 0.8285714285714286,
+    "laughter": 0.8571428571428572,
+    "child_speech": 0.7394366197183099,
+    "other": 0.8583333333333333
+   },
+   "babbling_errors_to": {
+    "cry": 27,
+    "laughter": 14,
+    "child_speech": 18,
+    "other": 2,
+    "invalid": 1
+   },
+   "supported": true
+  },
+  "H5": {
+   "labels_to_95pct": {
+    "random": 130,
+    "uncertainty": 130
+   },
+   "full_data_macro_f1": 0.533477069358341,
+   "supported": false
+  }
+ },
+ "pairwise_kappa_main_listeners": {
+  "openai/gpt-audio vs google/gemini-4-neon": 0.7368836976215257,
+  "openai/gpt-audio vs meta/muse-wonder": 0.7544176281549554,
+  "google/gemini-4-neon vs meta/muse-wonder": 0.7652808946027156
+ },
+ "api_costs_usd": {
+  "control": {
+   "calls": 160,
+   "usd": 0.58793978
+  },
+  "dev": {
+   "calls": 186,
+   "usd": 0.796295
+  },
+  "pilot": {
+   "calls": 33,
+   "usd": 0.1877051
+  },
+  "review": {
+   "calls": 63,
+   "usd": 0.38012
+  },
+  "test": {
+   "calls": 2558,
+   "usd": 11.94780416
+  },
+  "train": {
+   "calls": 1768,
+   "usd": 10.278649999999999
+  },
+  "total_usd": 24.17851404
+ },
+ "train_teacher_labels": {
+  "google/gemini-4-neon": {
+   "label_counts": {
+    "babbling": 20,
+    "cry": 40,
+    "laughter": 45,
+    "child_speech": 98,
+    "other": 160,
+    "invalid": 8
+   },
+   "babbling_said": 20,
+   "babbling_right": 14,
+   "babbling_true": 30
+  },
+  "meta/muse-wonder": {
+   "label_counts": {
+    "babbling": 24,
+    "cry": 43,
+    "laughter": 41,
+    "child_speech": 79,
+    "other": 184,
+    "invalid": 0
+   },
+   "babbling_said": 24,
+   "babbling_right": 15,
+   "babbling_true": 30
+  },
+  "openai/gpt-audio-mini": {
+   "label_counts": {
+    "babbling": 6,
+    "cry": 54,
+    "laughter": 54,
+    "child_speech": 53,
+    "other": 201,
+    "invalid": 3
+   },
+   "babbling_said": 6,
+   "babbling_right": 4,
+   "babbling_true": 30
+  },
+  "openai/gpt-audio": {
+   "label_counts": {
+    "babbling": 20,
+    "cry": 42,
+    "laughter": 48,
+    "child_speech": 73,
+    "other": 188,
+    "invalid": 0
+   },
+   "babbling_said": 20,
+   "babbling_right": 11,
+   "babbling_true": 30
+  }
+ },
+ "dev_prompt_development": {
+  "gpt-audio_v0": {
+   "n": 93,
+   "macro_f1": 0.6497314731986463,
+   "babbling_right": 2,
+   "babbling_true": 7
+  },
+  "gpt-audio_v1": {
+   "n": 93,
+   "macro_f1": 0.6981028954767424,
+   "babbling_right": 2,
+   "babbling_true": 7
+  }
+ }
+}

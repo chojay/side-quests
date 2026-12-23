@@ -1,0 +1,44 @@
+{
+ "disputed": {
+  "answered": 33,
+  "sided_with_label": 8,
+  "sided_with_models": 24,
+  "unsure": 0,
+  "other_answer": 1
+ },
+ "control": {
+  "answered": 30,
+  "sided_with_label": 29,
+  "sided_with_models": 29,
+  "unsure": 0,
+  "other_answer": 1
+ },
+ "corrected_labels": {
+  "eval-PwqSLPyi3X0": "child_speech",
+  "eval-RoCgDJzPKB0": "child_speech",
+  "eval-FTOafffuu5U": "child_speech",
+  "eval-PD7RisfbHqI": "laughter",
+  "eval-GkpUU3VX4wQ": "child_speech",
+  "eval-oZ2PS38NJtI": "other",
+  "eval-At3hmrH23NI": "cry",
+  "eval-g4qJi2tipZ8": "child_speech",
+  "eval-ieZmQbzQYtw": "other",
+  "eval-NXZS5FiPhA4": "cry",
+  "eval-8wT5dihdt4E": "other",
+  "eval-qWIzaRz4nxM": "laughter",
+  "eval-yIUWTq7dOJU": "babbling",
+  "eval-ztHoEQYDLDo": "child_speech",
+  "eval-RXJxtAHtkcs": "babbling",
+  "eval-npfjFvHidtI": "laughter",
+  "eval-idJsQ3F071k": "child_speech",
+  "eval-7s6xFTV74tE": "babbling",
+  "eval-Mj51bVlY8Fg": "child_speech",
+  "eval-v02rykpgy-4": "laughter",
+  "eval-fyf_A3-tLuk": "laughter",
+  "eval-bt6HajgJ9Ls": "laughter",
+  "eval-f61vxWAeITg": "laughter",
+  "eval-8rKtax0rSuw": "other",
+  "eval-VwcaDl7eg30": "child_speech",
+  "eval-Le4vGJ4U7AM": "child_speech"
+ }
+}

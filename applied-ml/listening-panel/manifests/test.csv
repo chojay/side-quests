@@ -1,0 +1,382 @@
+clip_id,video_id,split,config,offset,shard,row_in_shard,task_class,hard_negative,human_labels
+eval--gCqnkIUmp0,-gCqnkIUmp0,test,balanced,6759,13.parquet,260,babbling,0,"Babbling|Music|Speech|Inside, small room"
+eval--hedbpc8T0E,-hedbpc8T0E,test,balanced,6771,13.parquet,272,babbling,0,Babbling
+eval-2mw1UMcc_Ys,2mw1UMcc_Ys,test,balanced,27,00.parquet,27,babbling,0,Babbling|Speech
+eval-3UCK4XCrvoc,3UCK4XCrvoc,test,balanced,104,00.parquet,104,babbling,0,Babbling
+eval-7uK5ctEget0,7uK5ctEget0,test,balanced,961,01.parquet,461,babbling,0,"Babbling|Domestic animals, pets|Dog|Animal"
+eval-8J4YSr55IbY,8J4YSr55IbY,test,balanced,1690,03.parquet,190,babbling,0,Babbling
+eval-Bxpp8MU3Dc0,Bxpp8MU3Dc0,test,balanced,5447,10.parquet,447,babbling,0,Babbling|Speech
+eval-ElgXgJjGZbQ,ElgXgJjGZbQ,test,balanced,7927,15.parquet,428,babbling,0,"Babbling|Speech|Inside, small room"
+eval-FTOafffuu5U,FTOafffuu5U,test,balanced,9017,18.parquet,18,babbling,0,Babbling|Speech
+eval-H3P5GZ8fMCw,H3P5GZ8fMCw,test,balanced,9848,19.parquet,349,babbling,0,Babbling|Tearing|Speech
+eval-Le4vGJ4U7AM,Le4vGJ4U7AM,test,balanced,4148,08.parquet,148,babbling,0,Babbling|Speech
+eval-Mj51bVlY8Fg,Mj51bVlY8Fg,test,balanced,1823,03.parquet,323,babbling,0,"Babbling|Speech|Inside, small room"
+eval-NXZS5FiPhA4,NXZS5FiPhA4,test,balanced,1056,02.parquet,56,babbling,0,Babbling|Music|Speech
+eval-Oc9azgD3RJ8,Oc9azgD3RJ8,test,balanced,2217,04.parquet,217,babbling,0,Babbling|Music|Crow|Caw|Giggle|Snicker|Speech
+eval-OlyUke5XFw4,OlyUke5XFw4,test,balanced,2239,04.parquet,239,babbling,0,Babbling
+eval-P_utET7TCMQ,P_utET7TCMQ,test,balanced,4842,09.parquet,342,babbling,0,"Babbling|Speech|Inside, small room"
+eval-SwRjY1-ojAU,SwRjY1-ojAU,test,balanced,8656,17.parquet,157,babbling,0,"Babbling|Music|Inside, small room"
+eval-ULLJMxwt8Jc,ULLJMxwt8Jc,test,balanced,2279,04.parquet,279,babbling,0,Babbling|Speech
+eval-UfkehxAd_M4,UfkehxAd_M4,test,balanced,2369,04.parquet,369,babbling,0,Babbling
+eval-WcPOGKf6RE8,WcPOGKf6RE8,test,balanced,11050,22.parquet,51,babbling,0,"Laughter|Babbling|Bark|Domestic animals, pets|Speech|Dog|Animal"
+eval-Y6-EXl7Njzg,Y6-EXl7Njzg,test,balanced,11312,22.parquet,313,babbling,0,"Laughter|Babbling|Tick|Chuckle, chortle|Snicker|Speech"
+eval-Z8e1GUopzRk,Z8e1GUopzRk,test,balanced,12213,24.parquet,214,babbling,0,Babbling|Speech
+eval-_AadO6XA3OU,_AadO6XA3OU,test,balanced,12417,24.parquet,418,babbling,0,Laughter|Babbling|Snicker|Speech
+eval-a7WAfwKi88Q,a7WAfwKi88Q,test,balanced,12597,25.parquet,98,babbling,0,"Conversation|Babbling|Female speech, woman speaking|Music|Speech"
+eval-aXV-yaFmQNk,aXV-yaFmQNk,test,balanced,12640,25.parquet,141,babbling,0,Babbling
+eval-al5JLR2skWY,al5JLR2skWY,test,balanced,12763,25.parquet,264,babbling,0,Babbling
+eval-bHmbZDvqpyo,bHmbZDvqpyo,test,balanced,12841,25.parquet,342,babbling,0,Babbling|Speech
+eval-bt6HajgJ9Ls,bt6HajgJ9Ls,test,balanced,12985,25.parquet,486,babbling,0,"Babbling|Speech|Inside, small room"
+eval-f61vxWAeITg,f61vxWAeITg,test,balanced,4507,09.parquet,7,babbling,0,Babbling
+eval-kGwrxzwJdRA,kGwrxzwJdRA,test,balanced,9053,18.parquet,54,babbling,0,Babbling
+eval-mF6mWHFxd6w,mF6mWHFxd6w,test,balanced,14442,28.parquet,443,babbling,0,Babbling
+eval-oCVRgGxkKo4,oCVRgGxkKo4,test,balanced,14885,29.parquet,386,babbling,0,"Babbling|Speech|Inside, small room"
+eval-qWIzaRz4nxM,qWIzaRz4nxM,test,balanced,15141,30.parquet,142,babbling,0,Laughter|Babbling|Speech
+eval-w_2CuyovnhM,w_2CuyovnhM,test,balanced,16531,33.parquet,32,babbling,0,"Babbling|Speech|Inside, small room"
+eval-yXZDVz-3ebg,yXZDVz-3ebg,test,balanced,10716,21.parquet,217,babbling,0,Laughter|Babbling|Speech
+eval--FoTxwPOz3U,-FoTxwPOz3U,test,balanced,6628,13.parquet,129,child_speech,0,"Gargling|Speech|Child speech, kid speaking"
+eval--G04QpzSpbU,-G04QpzSpbU,test,balanced,6627,13.parquet,128,child_speech,0,"Purr|Child speech, kid speaking"
+eval--jZENGDFArw,-jZENGDFArw,test,balanced,6781,13.parquet,282,child_speech,0,"Speech|Clapping|Child speech, kid speaking"
+eval--jaY3LS3Dv0,-jaY3LS3Dv0,test,balanced,6782,13.parquet,283,child_speech,0,"Speech|Hands|Child speech, kid speaking"
+eval--pBFsYisTCM,-pBFsYisTCM,test,balanced,6820,13.parquet,321,child_speech,0,"Vibraphone|Child speech, kid speaking"
+eval-09kqMqn5rWs,09kqMqn5rWs,test,balanced,6111,12.parquet,111,child_speech,0,"Speech|Child speech, kid speaking|Children playing|Outside, rural or natural"
+eval-0_O6nVfnCH8,0_O6nVfnCH8,test,balanced,6957,13.parquet,458,child_speech,0,"Splash, splatter|Speech|Child speech, kid speaking"
+eval-1uhuVsFGe6E,1uhuVsFGe6E,test,balanced,7454,14.parquet,455,child_speech,0,"Music|Water|Child speech, kid speaking|Children playing"
+eval-2-XyCIq8Yp0,2-XyCIq8Yp0,test,balanced,7475,14.parquet,476,child_speech,0,"Speech|Child speech, kid speaking|Child singing"
+eval-23HYypV2gcM,23HYypV2gcM,test,balanced,7491,14.parquet,492,child_speech,0,"Speech|Child speech, kid speaking|Children playing"
+eval-2N2msWTHybg,2N2msWTHybg,test,balanced,9302,18.parquet,303,child_speech,0,"Speech|Child speech, kid speaking|Children playing"
+eval-3pV7d32BfBQ,3pV7d32BfBQ,test,balanced,9614,19.parquet,115,child_speech,0,"Speech|Roaring cats (lions, tigers)|Animal|Child speech, kid speaking|Children playing"
+eval-40AD_oH9eCU,40AD_oH9eCU,test,balanced,9735,19.parquet,236,child_speech,0,"Slosh|Speech|Child speech, kid speaking|Outside, rural or natural"
+eval-4GPDqOodSUU,4GPDqOodSUU,test,balanced,10897,21.parquet,398,child_speech,0,"Crying, sobbing|Speech|Child speech, kid speaking"
+eval-4PYTtp78Ig0,4PYTtp78Ig0,test,balanced,10954,21.parquet,455,child_speech,0,"Screaming|Music|Speech|Child speech, kid speaking"
+eval-4TgXgwVndiw,4TgXgwVndiw,test,balanced,11478,22.parquet,479,child_speech,0,"Music|Speech|Child speech, kid speaking|Children playing|Inside, large room or hall"
+eval-4VdV7ELQ9vE,4VdV7ELQ9vE,test,balanced,11494,22.parquet,495,child_speech,0,"Giggle|Child speech, kid speaking"
+eval-50cOkl6Mz5E,50cOkl6Mz5E,test,balanced,11692,23.parquet,193,child_speech,0,"Speech|Child speech, kid speaking|Inside, public space"
+eval-5Hr6HKMTS18,5Hr6HKMTS18,test,balanced,11766,23.parquet,267,child_speech,0,"Camera|Child speech, kid speaking"
+eval-5PYzLVpPSXA,5PYzLVpPSXA,test,balanced,11779,23.parquet,280,child_speech,0,"Music|Music for children|Speech|Child speech, kid speaking|Boing"
+eval-67LwMQTrdI4,67LwMQTrdI4,test,balanced,12044,24.parquet,45,child_speech,0,"Speech|Child speech, kid speaking|Boing"
+eval-6HvJzsvx8Io,6HvJzsvx8Io,test,balanced,3191,06.parquet,191,child_speech,0,"Wail, moan|Speech|Child speech, kid speaking"
+eval-6PSsSboko5E,6PSsSboko5E,test,balanced,3217,06.parquet,217,child_speech,0,"Gurgling|Speech|Child speech, kid speaking"
+eval-6gBqjgsHL2k,6gBqjgsHL2k,test,balanced,3236,06.parquet,236,child_speech,0,"Gargling|Child speech, kid speaking"
+eval-78t2zq75Amg,78t2zq75Amg,test,balanced,760,01.parquet,260,child_speech,0,"Gargling|Speech|Child speech, kid speaking"
+eval-7nQxWCn_dBg,7nQxWCn_dBg,test,balanced,917,01.parquet,417,child_speech,0,"Speech|Child speech, kid speaking|Children playing|Inside, small room"
+eval-7s6xFTV74tE,7s6xFTV74tE,test,balanced,947,01.parquet,447,child_speech,0,"Wheeze|Child speech, kid speaking"
+eval-8rKtax0rSuw,8rKtax0rSuw,test,balanced,2391,04.parquet,391,child_speech,0,"Singing|Music|Rock and roll|Child speech, kid speaking|Child singing"
+eval-8wT5dihdt4E,8wT5dihdt4E,test,balanced,2413,04.parquet,413,child_speech,0,"Plop|Speech|Child speech, kid speaking"
+eval-9FOxcwocgJA,9FOxcwocgJA,test,balanced,2513,05.parquet,13,child_speech,0,"Giggle|Child speech, kid speaking"
+eval-9UfnuoaQaXk,9UfnuoaQaXk,test,balanced,2574,05.parquet,74,child_speech,0,"Music|Speech|Child speech, kid speaking|Crumpling, crinkling|Inside, small room"
+eval-9_eXYyA8N18,9_eXYyA8N18,test,balanced,2607,05.parquet,107,child_speech,0,"Speech|Clapping|Child speech, kid speaking"
+eval-9xvmNaF73fo,9xvmNaF73fo,test,balanced,3416,06.parquet,416,child_speech,0,"Writing|Speech|Child speech, kid speaking"
+eval-A458iJLZGvg,A458iJLZGvg,test,balanced,3449,06.parquet,449,child_speech,0,"Laughter|Speech|Hands|Child speech, kid speaking|Inside, small room"
+eval-At3hmrH23NI,At3hmrH23NI,test,balanced,4034,08.parquet,34,child_speech,0,"Crying, sobbing|Speech|Child speech, kid speaking|Inside, small room"
+eval-Ay7bs8DMMyA,Ay7bs8DMMyA,test,balanced,4632,09.parquet,132,child_speech,0,"Throat clearing|Child speech, kid speaking"
+eval-BuhCuSnq6DI,BuhCuSnq6DI,test,balanced,5424,10.parquet,424,child_speech,0,"Music|Splash, splatter|Speech|Child speech, kid speaking"
+eval-BymkWsAcLR4,BymkWsAcLR4,test,balanced,5456,10.parquet,456,child_speech,0,"Busy signal|Speech|Child speech, kid speaking"
+eval-C31iMozaMEA,C31iMozaMEA,test,balanced,5478,10.parquet,478,child_speech,0,"Speech|Hands|Child speech, kid speaking"
+eval-CXRemJ1ZLC8,CXRemJ1ZLC8,test,balanced,5660,11.parquet,160,child_speech,0,"Speech|Child speech, kid speaking|Children playing|Inside, small room"
+eval-CiuMO1EkzU4,CiuMO1EkzU4,test,balanced,5728,11.parquet,228,child_speech,0,"Speech|Clapping|Child speech, kid speaking"
+eval-D668Jl6zuAk,D668Jl6zuAk,test,balanced,5870,11.parquet,370,child_speech,0,"Speech|Hands|Child speech, kid speaking"
+eval-E-QLJc3jiEg,E-QLJc3jiEg,test,balanced,7579,15.parquet,80,child_speech,0,"Hands|Child speech, kid speaking"
+eval-EgpsSwHlXqA,EgpsSwHlXqA,test,balanced,7909,15.parquet,410,child_speech,0,"Splash, splatter|Speech|Child speech, kid speaking"
+eval-HRaMaCCoRCY,HRaMaCCoRCY,test,balanced,9966,19.parquet,467,child_speech,0,"Goat|Speech|Animal|Child speech, kid speaking"
+eval-HcmzzM7q6-4,HcmzzM7q6-4,test,balanced,10017,20.parquet,18,child_speech,0,"Music|Music for children|Tearing|Speech|Child speech, kid speaking"
+eval-I4_cuFy_SHc,I4_cuFy_SHc,test,balanced,2792,05.parquet,292,child_speech,0,"Speech|Typewriter|Child speech, kid speaking|Inside, small room"
+eval-K5aJwQ2X2Sc,K5aJwQ2X2Sc,test,balanced,10692,21.parquet,193,child_speech,0,"Speech|Child speech, kid speaking|Children playing|Inside, small room"
+eval-KSOxq1eovtw,KSOxq1eovtw,test,balanced,11158,22.parquet,159,child_speech,0,"Hands|Clapping|Child speech, kid speaking"
+eval-KZoSQEDgZG4,KZoSQEDgZG4,test,balanced,11193,22.parquet,194,child_speech,0,"Music|Lullaby|Speech|Child speech, kid speaking"
+eval-KbOySeP46l4,KbOySeP46l4,test,balanced,11204,22.parquet,205,child_speech,0,"Belly laugh|Speech|Child speech, kid speaking|Inside, small room"
+eval-KdPjKD7F1-Y,KdPjKD7F1-Y,test,balanced,11212,22.parquet,213,child_speech,0,"Run|Speech|Child speech, kid speaking"
+eval-KqF-WZRVs-w,KqF-WZRVs-w,test,balanced,11835,23.parquet,336,child_speech,0,"Music|Speech|Child speech, kid speaking|Child singing"
+eval-Kqt4BiLQeeI,Kqt4BiLQeeI,test,balanced,11849,23.parquet,350,child_speech,0,"Cough|Speech|Child speech, kid speaking"
+eval-LAioE289jR4,LAioE289jR4,test,balanced,3672,07.parquet,172,child_speech,0,"Speech|Child speech, kid speaking|Children playing"
+eval-MOr1AtMw1bw,MOr1AtMw1bw,test,balanced,1212,02.parquet,212,child_speech,0,"Screaming|Speech|Child speech, kid speaking|Inside, small room"
+eval-OH4QB--KKwg,OH4QB--KKwg,test,balanced,1360,02.parquet,360,child_speech,0,"Goat|Speech|Animal|Child speech, kid speaking|Children playing"
+eval-OIqd2UrvGcI,OIqd2UrvGcI,test,balanced,1111,02.parquet,111,child_speech,0,"Ice cream truck, ice cream van|Music|Vehicle|Speech|Child speech, kid speaking"
+eval-ObsBPcuHT5Q,ObsBPcuHT5Q,test,balanced,2216,04.parquet,216,child_speech,0,"Tearing|Speech|Child speech, kid speaking"
+eval-PD7RisfbHqI,PD7RisfbHqI,test,balanced,4340,08.parquet,340,child_speech,0,"Shuffle|Speech|Child speech, kid speaking"
+eval-PRzlNIAxemw,PRzlNIAxemw,test,balanced,4800,09.parquet,300,child_speech,0,"Singing|Mantra|Music|Child speech, kid speaking|Child singing"
+eval-Pi71Wuvwg5Y,Pi71Wuvwg5Y,test,balanced,4880,09.parquet,380,child_speech,0,"Speech|Child speech, kid speaking|Children playing"
+eval-PlMt7NoIYDU,PlMt7NoIYDU,test,balanced,5348,10.parquet,348,child_speech,0,"Music|Breaking|Speech|Child speech, kid speaking|Inside, small room"
+eval-QHtpX2ATek0,QHtpX2ATek0,test,balanced,7621,15.parquet,122,child_speech,0,"Speech|Child speech, kid speaking|Inside, public space"
+eval-QrcL5TkDTD0,QrcL5TkDTD0,test,balanced,8102,16.parquet,103,child_speech,0,"Alarm clock|Speech|Child speech, kid speaking"
+eval-RI2T1BBL_8I,RI2T1BBL_8I,test,balanced,8218,16.parquet,219,child_speech,0,"Music|Shuffle|Speech|Child speech, kid speaking"
+eval-RP9ix8mjF20,RP9ix8mjF20,test,balanced,8308,16.parquet,309,child_speech,0,"Bouncing|Child speech, kid speaking"
+eval-RXJxtAHtkcs,RXJxtAHtkcs,test,balanced,8240,16.parquet,241,child_speech,0,"Cough|Speech|Child speech, kid speaking"
+eval-Rn8Te4D0EuU,Rn8Te4D0EuU,test,balanced,8433,16.parquet,434,child_speech,0,"Music|Shout|Speech|Child speech, kid speaking"
+eval-RtUTtZ-DZZM,RtUTtZ-DZZM,test,balanced,8457,16.parquet,458,child_speech,0,"Music|Belly laugh|Speech|Child speech, kid speaking"
+eval-TB3VhNczX88,TB3VhNczX88,test,balanced,8706,17.parquet,207,child_speech,0,"Cough|Speech|Child speech, kid speaking"
+eval-THabBXHUpAM,THabBXHUpAM,test,balanced,8733,17.parquet,234,child_speech,0,"Speech|Child speech, kid speaking|Children playing|Outside, urban or manmade"
+eval-TNCJ68vFKg8,TNCJ68vFKg8,test,balanced,8753,17.parquet,254,child_speech,0,"Belly laugh|Child speech, kid speaking"
+eval-Tqnv3P3DB2E,Tqnv3P3DB2E,test,balanced,8858,17.parquet,359,child_speech,0,"Horse|Child speech, kid speaking"
+eval-UI7rXDuYrMM,UI7rXDuYrMM,test,balanced,2267,04.parquet,267,child_speech,0,"Singing|Music|Clapping|Child speech, kid speaking"
+eval-URmMmkFEYhc,URmMmkFEYhc,test,balanced,2297,04.parquet,297,child_speech,0,"Speech|Child speech, kid speaking|Children playing"
+eval-VPhcuvPn6L4,VPhcuvPn6L4,test,balanced,10371,20.parquet,372,child_speech,0,"Finger snapping|Speech|Child speech, kid speaking|Inside, small room"
+eval-VRLST_4xmAs,VRLST_4xmAs,test,balanced,10385,20.parquet,386,child_speech,0,"Speech|Hands|Clapping|Child speech, kid speaking"
+eval-VZHuBw-BhDg,VZHuBw-BhDg,test,balanced,11647,23.parquet,148,child_speech,0,"Giggle|Speech|Child speech, kid speaking"
+eval-W-OfKxzsiv4,W-OfKxzsiv4,test,balanced,6413,12.parquet,413,child_speech,0,"Mechanical fan|Speech|Child speech, kid speaking"
+eval-WD2HPRlvVwA,WD2HPRlvVwA,test,balanced,10427,20.parquet,428,child_speech,0,"Singing|Music|Child speech, kid speaking|Child singing"
+eval-WR4vkITJckY,WR4vkITJckY,test,balanced,11007,22.parquet,8,child_speech,0,"Speech|Child speech, kid speaking|Children playing"
+eval-Y8pS5H0cnaA,Y8pS5H0cnaA,test,balanced,11328,22.parquet,329,child_speech,0,"Crying, sobbing|Speech|Child speech, kid speaking|Inside, small room"
+eval-YN6pV8UsmTA,YN6pV8UsmTA,test,balanced,11378,22.parquet,379,child_speech,0,"Speech|Microwave oven|Child speech, kid speaking"
+eval-ZGrmfYmxXkc,ZGrmfYmxXkc,test,balanced,12238,24.parquet,239,child_speech,0,"Walk, footsteps|Speech|Child speech, kid speaking"
+eval-ZVMxLiAWfR4,ZVMxLiAWfR4,test,balanced,12298,24.parquet,299,child_speech,0,"Squeak|Child speech, kid speaking"
+eval-_-_U21mzk40,_-_U21mzk40,test,balanced,12375,24.parquet,376,child_speech,0,"Laughter|Female speech, woman speaking|Snicker|Speech|Child speech, kid speaking"
+eval-_iQ2hXonRsY,_iQ2hXonRsY,test,balanced,3911,07.parquet,411,child_speech,0,"Belly laugh|Child speech, kid speaking"
+eval-a7XwPgmB0ro,a7XwPgmB0ro,test,balanced,12598,25.parquet,99,child_speech,0,"Speech|Child speech, kid speaking|Children playing|Outside, rural or natural"
+eval-am29ZpBd3nI,am29ZpBd3nI,test,balanced,12766,25.parquet,267,child_speech,0,"Singing|Music|Speech|Child speech, kid speaking|Children playing|Outside, urban or manmade"
+eval-bg8m7K9pxFI,bg8m7K9pxFI,test,balanced,12932,25.parquet,433,child_speech,0,"Bouncing|Child speech, kid speaking"
+eval-cCVd_I1M_fs,cCVd_I1M_fs,test,balanced,13064,26.parquet,65,child_speech,0,"Crying, sobbing|Giggle|Speech|Child speech, kid speaking|Inside, small room"
+eval-d-svfUMX3BM,d-svfUMX3BM,test,balanced,13193,26.parquet,194,child_speech,0,"Hands|Child speech, kid speaking"
+eval-dHOJW7uPZ5g,dHOJW7uPZ5g,test,balanced,13254,26.parquet,255,child_speech,0,"Music|Rattle (instrument)|Child speech, kid speaking"
+eval-dOKfGfiqJns,dOKfGfiqJns,test,balanced,13281,26.parquet,282,child_speech,0,"Bouncing|Child speech, kid speaking"
+eval-eAnk9fOKUEA,eAnk9fOKUEA,test,balanced,4199,08.parquet,199,child_speech,0,"Speech|Child speech, kid speaking|Children playing|Inside, public space"
+eval-emn0oCLlsGA,emn0oCLlsGA,test,balanced,4422,08.parquet,422,child_speech,0,"Music|Music for children|Speech|Child speech, kid speaking|Boing"
+eval-fZHybuxLwo8,fZHybuxLwo8,test,balanced,4435,08.parquet,435,child_speech,0,"Speech|Child speech, kid speaking|Children playing"
+eval-flwcnHjaVZI,flwcnHjaVZI,test,balanced,13522,27.parquet,23,child_speech,0,"Speech|Hands|Child speech, kid speaking"
+eval-fyf_A3-tLuk,fyf_A3-tLuk,test,balanced,13562,27.parquet,63,child_speech,0,"Speech|Child speech, kid speaking|Children playing|Inside, small room"
+eval-g9hV548gd2I,g9hV548gd2I,test,balanced,13735,27.parquet,236,child_speech,0,"Singing|Child speech, kid speaking|Child singing"
+eval-gL9d82dr99M,gL9d82dr99M,test,balanced,13593,27.parquet,94,child_speech,0,"Speech|Child speech, kid speaking|Children playing"
+eval-hq4s4S9wMWI,hq4s4S9wMWI,test,balanced,5151,10.parquet,151,child_speech,0,"Music|Speech|Child speech, kid speaking|Inside, small room|Inside, public space"
+eval-ieZmQbzQYtw,ieZmQbzQYtw,test,balanced,611,01.parquet,111,child_speech,0,"Zipper (clothing)|Giggle|Belly laugh|Speech|Child speech, kid speaking"
+eval-j2JoL0Bmx4M,j2JoL0Bmx4M,test,balanced,13821,27.parquet,322,child_speech,0,"Male speech, man speaking|Giggle|Speech|Child speech, kid speaking"
+eval-jIN3_2uHzlo,jIN3_2uHzlo,test,balanced,14074,28.parquet,75,child_speech,0,"Bouncing|Speech|Child speech, kid speaking"
+eval-jZzj77SLCqk,jZzj77SLCqk,test,balanced,13883,27.parquet,384,child_speech,0,"Singing|Jingle (music)|Music|Music for children|Song|Child speech, kid speaking"
+eval-jqp6Iug3Haw,jqp6Iug3Haw,test,balanced,13956,27.parquet,457,child_speech,0,"Singing|Music|Music for children|Speech|Clapping|Child speech, kid speaking"
+eval-k21xL8UMKFU,k21xL8UMKFU,test,balanced,13990,27.parquet,491,child_speech,0,"Speech|Child speech, kid speaking|Children playing|Inside, small room"
+eval-kQfIiIiAcn8,kQfIiIiAcn8,test,balanced,9086,18.parquet,87,child_speech,0,"Music|Speech|Child speech, kid speaking|Children playing"
+eval-kcL-cVwT6IM,kcL-cVwT6IM,test,balanced,14129,28.parquet,130,child_speech,0,"Music|Speech|Hands|Child speech, kid speaking|Inside, small room"
+eval-klF5jHsp2rs,klF5jHsp2rs,test,balanced,14165,28.parquet,166,child_speech,0,"Pour|Speech|Child speech, kid speaking"
+eval-lVNmt67p86k,lVNmt67p86k,test,balanced,14339,28.parquet,340,child_speech,0,"Music|Child speech, kid speaking|Child singing"
+eval-m1e9aOwRiDQ,m1e9aOwRiDQ,test,balanced,14390,28.parquet,391,child_speech,0,"Air horn, truck horn|Vehicle horn, car horn, honking|Speech|Child speech, kid speaking|Inside, small room"
+eval-mOl9Z3ophZA,mOl9Z3ophZA,test,balanced,14470,28.parquet,471,child_speech,0,"Speech|Child speech, kid speaking|Children playing|Outside, urban or manmade"
+eval-mtmKNWUNK2c,mtmKNWUNK2c,test,balanced,14594,29.parquet,95,child_speech,0,"Giggle|Speech|Child speech, kid speaking|Inside, small room"
+eval-n4lyLJf0D-c,n4lyLJf0D-c,test,balanced,14634,29.parquet,135,child_speech,0,"Music|Child speech, kid speaking|Child singing"
+eval-npfjFvHidtI,npfjFvHidtI,test,balanced,14793,29.parquet,294,child_speech,0,"Squeak|Speech|Child speech, kid speaking|Inside, small room"
+eval-oH-u_pxYdF0,oH-u_pxYdF0,test,balanced,14902,29.parquet,403,child_speech,0,"Toothbrush|Speech|Child speech, kid speaking"
+eval-oMmqKfmiDC0,oMmqKfmiDC0,test,balanced,14930,29.parquet,431,child_speech,0,"Female speech, woman speaking|Bouncing|Chuckle, chortle|Speech|Child speech, kid speaking"
+eval-oZ2PS38NJtI,oZ2PS38NJtI,test,balanced,14976,29.parquet,477,child_speech,0,"Music|Child speech, kid speaking|Child singing"
+eval-om9_3hyQyg0,om9_3hyQyg0,test,balanced,9187,18.parquet,188,child_speech,0,"Bicycle|Vehicle|Speech|Child speech, kid speaking"
+eval-pCyBMztWUFk,pCyBMztWUFk,test,balanced,15040,30.parquet,41,child_speech,0,"Speech|Hands|Clapping|Child speech, kid speaking"
+eval-pEbbXAYA0SA,pEbbXAYA0SA,test,balanced,15043,30.parquet,44,child_speech,0,"Music|Speech|Child speech, kid speaking|Children playing|Inside, small room"
+eval-qJEmruL7fzk,qJEmruL7fzk,test,balanced,15480,30.parquet,481,child_speech,0,"Biting|Speech|Child speech, kid speaking"
+eval-sWXpzTZWNAI,sWXpzTZWNAI,test,balanced,15623,31.parquet,124,child_speech,0,"Belly laugh|Speech|Child speech, kid speaking"
+eval-syIwNMo2TUA,syIwNMo2TUA,test,balanced,15991,31.parquet,492,child_speech,0,"Screaming|Speech|Child speech, kid speaking"
+eval-szHnqCybo88,szHnqCybo88,test,balanced,15994,31.parquet,495,child_speech,0,"Speech|Throat clearing|Child speech, kid speaking|Inside, small room"
+eval-t2PvIMnl6zA,t2PvIMnl6zA,test,balanced,16011,32.parquet,12,child_speech,0,"Music|Pig|Speech|Child speech, kid speaking|Oink"
+eval-tEFlN-xm9Rs,tEFlN-xm9Rs,test,balanced,16041,32.parquet,42,child_speech,0,"Doorbell|Speech|Child speech, kid speaking|Inside, small room"
+eval-u4X11MnUWX8,u4X11MnUWX8,test,balanced,15844,31.parquet,345,child_speech,0,"Speech|Child speech, kid speaking|Children playing|Inside, large room or hall"
+eval-uYF3J5N8uFQ,uYF3J5N8uFQ,test,balanced,16089,32.parquet,90,child_speech,0,"Speech|Pink noise|Child speech, kid speaking"
+eval-v02rykpgy-4,v02rykpgy-4,test,balanced,16185,32.parquet,186,child_speech,0,"Music|Maraca|Child speech, kid speaking"
+eval-vvJKJH84cQ0,vvJKJH84cQ0,test,balanced,16386,32.parquet,387,child_speech,0,"Giggle|Speech|Child speech, kid speaking|Inside, large room or hall"
+eval-wy5edFMFcyM,wy5edFMFcyM,test,balanced,16634,33.parquet,135,child_speech,0,"Music|Splash, splatter|Speech|Child speech, kid speaking"
+eval-y-VzJ-bEREc,y-VzJ-bEREc,test,balanced,10273,20.parquet,274,child_speech,0,"Giggle|Speech|Child speech, kid speaking"
+eval-yIUWTq7dOJU,yIUWTq7dOJU,test,balanced,10475,20.parquet,476,child_speech,0,"Music|Tambourine|Speech|Child speech, kid speaking"
+eval-yOYHAi__xOw,yOYHAi__xOw,test,balanced,10493,20.parquet,494,child_speech,0,"Speech|Hands|Child speech, kid speaking|Inside, small room"
+eval-yzKLxlmVCKk,yzKLxlmVCKk,test,balanced,16895,33.parquet,396,child_speech,0,"Clapping|Child speech, kid speaking|Inside, large room or hall"
+eval-z32IXFJ4sKk,z32IXFJ4sKk,test,balanced,16917,33.parquet,418,child_speech,0,"Giggle|Speech|Child speech, kid speaking"
+eval-z5pMEWmhXVQ,z5pMEWmhXVQ,test,balanced,16927,33.parquet,428,child_speech,0,"Music|Slosh|Speech|Child speech, kid speaking|Outside, urban or manmade"
+eval-zOfThlg_c7M,zOfThlg_c7M,test,balanced,17005,34.parquet,6,child_speech,0,"Slam|Speech|Child speech, kid speaking"
+eval-2eWobSpugTw,2eWobSpugTw,test,balanced,9526,19.parquet,27,cry,0,"Baby cry, infant cry"
+eval-3KwulXmBX-8,3KwulXmBX-8,test,balanced,2175,04.parquet,175,cry,0,"Baby cry, infant cry"
+eval-4KxLSx-EhHI,4KxLSx-EhHI,test,balanced,10930,21.parquet,431,cry,0,"Speech|Baby cry, infant cry"
+eval-5Eu8C0010X0,5Eu8C0010X0,test,balanced,11755,23.parquet,256,cry,0,"Music|Speech|Baby cry, infant cry"
+eval-9IuFwl2AtcI,9IuFwl2AtcI,test,balanced,2518,05.parquet,18,cry,0,"Speech|Baby cry, infant cry"
+eval-ABCUrbSmLuo,ABCUrbSmLuo,test,balanced,3498,06.parquet,498,cry,0,"Speech|Baby cry, infant cry"
+eval-GH4Ae3x12Lk,GH4Ae3x12Lk,test,balanced,9369,18.parquet,370,cry,0,"Crying, sobbing|Music|Speech|Baby cry, infant cry"
+eval-J30XVELrIEM,J30XVELrIEM,test,balanced,3055,06.parquet,55,cry,0,"Speech|Baby cry, infant cry"
+eval-K8On7nUJuP8,K8On7nUJuP8,test,balanced,10706,21.parquet,207,cry,0,"Music|Baby cry, infant cry"
+eval-MYtq46rNsCA,MYtq46rNsCA,test,balanced,1247,02.parquet,247,cry,0,"Music|Baby cry, infant cry"
+eval-P02Zdk3amjk,P02Zdk3amjk,test,balanced,2750,05.parquet,250,cry,0,"Speech|Baby cry, infant cry"
+eval-PVSHN_arz2k,PVSHN_arz2k,test,balanced,4824,09.parquet,324,cry,0,"Domestic animals, pets|Whimper|Speech|Animal|Baby cry, infant cry"
+eval-PyXQVNaAbHc,PyXQVNaAbHc,test,balanced,7010,14.parquet,11,cry,0,"Cough|Crying, sobbing|Speech|Baby cry, infant cry"
+eval-QhUa5vXLlCI,QhUa5vXLlCI,test,balanced,8062,16.parquet,63,cry,0,"Speech|Baby cry, infant cry"
+eval-StO32FBBIH4,StO32FBBIH4,test,balanced,8644,17.parquet,145,cry,0,"Baby cry, infant cry"
+eval-XZ5oHxjfHKY,XZ5oHxjfHKY,test,balanced,11106,22.parquet,107,cry,0,"Crying, sobbing|Speech|Baby cry, infant cry|Inside, small room"
+eval-Zm-sQnazFAQ,Zm-sQnazFAQ,test,balanced,12370,24.parquet,371,cry,0,"Whimper|Baby cry, infant cry"
+eval-ZnGO4o9SqHY,ZnGO4o9SqHY,test,balanced,3540,07.parquet,40,cry,0,"Crying, sobbing|Speech|Baby cry, infant cry"
+eval-dIIiaO12I5Q,dIIiaO12I5Q,test,balanced,13253,26.parquet,254,cry,0,"Baby cry, infant cry"
+eval-eXkDr7HlT0k,eXkDr7HlT0k,test,balanced,4286,08.parquet,286,cry,0,"Speech|Baby cry, infant cry|Inside, small room"
+eval-g9Qah25_yH0,g9Qah25_yH0,test,balanced,13733,27.parquet,234,cry,0,"Speech|Baby cry, infant cry"
+eval-hC7sSMWLwDo,hC7sSMWLwDo,test,balanced,5115,10.parquet,115,cry,0,"Baby cry, infant cry"
+eval-iiAK295_-jk,iiAK295_-jk,test,balanced,627,01.parquet,127,cry,0,"Music|Speech|Baby cry, infant cry"
+eval-jPIEgoO4cL0,jPIEgoO4cL0,test,balanced,13851,27.parquet,352,cry,0,"Speech|Baby cry, infant cry"
+eval-jr2kxASSRBY,jr2kxASSRBY,test,balanced,13955,27.parquet,456,cry,0,"Speech|Baby cry, infant cry"
+eval-nzwmPWAAQFg,nzwmPWAAQFg,test,balanced,14842,29.parquet,343,cry,0,"Baby cry, infant cry"
+eval-oPzAaB7LoqU,oPzAaB7LoqU,test,balanced,14944,29.parquet,445,cry,0,"Speech|Baby cry, infant cry"
+eval-pCVVjcjd1yM,pCVVjcjd1yM,test,balanced,15035,30.parquet,36,cry,0,"Baby cry, infant cry"
+eval-pP0fJ64QFHE,pP0fJ64QFHE,test,balanced,15085,30.parquet,86,cry,0,"Crying, sobbing|Music|Speech|Baby cry, infant cry|Inside, small room"
+eval-qMbGFWz9who,qMbGFWz9who,test,balanced,15493,30.parquet,494,cry,0,"Crying, sobbing|Music|Baby cry, infant cry|Inside, small room"
+eval-rkaM1yOncZ4,rkaM1yOncZ4,test,balanced,10116,20.parquet,117,cry,0,"Speech|Baby cry, infant cry"
+eval-tk4s-nlhmEQ,tk4s-nlhmEQ,test,balanced,15774,31.parquet,275,cry,0,"Music|Baby cry, infant cry"
+eval-y6jT3Q3gyvs,y6jT3Q3gyvs,test,balanced,10305,20.parquet,306,cry,0,"Baby cry, infant cry"
+eval-ypmfbwrqL4s,ypmfbwrqL4s,test,balanced,16867,33.parquet,368,cry,0,"Crying, sobbing|Speech|Baby cry, infant cry"
+eval-z15CKEUxkEg,z15CKEUxkEg,test,balanced,16907,33.parquet,408,cry,0,"Domestic animals, pets|Dog|Animal|Baby cry, infant cry|Inside, small room"
+eval--0BIyqJj9ZU,-0BIyqJj9ZU,test,balanced,6104,12.parquet,104,laughter,0,"Chuckle, chortle|Belly laugh|Baby laughter"
+eval--fPdOa99Iwg,-fPdOa99Iwg,test,balanced,6751,13.parquet,252,laughter,0,Snicker|Baby laughter
+eval-2VuKP6zZDDc,2VuKP6zZDDc,test,balanced,9339,18.parquet,340,laughter,0,"Speech|Baby laughter|Inside, small room"
+eval-3gCD4JFbxuo,3gCD4JFbxuo,test,balanced,9563,19.parquet,64,laughter,0,Laughter|Baby laughter
+eval-4AWUlyZP_CM,4AWUlyZP_CM,test,balanced,10872,21.parquet,373,laughter,0,Laughter|Baby laughter
+eval-56JhihsdBXI,56JhihsdBXI,test,balanced,11715,23.parquet,216,laughter,0,Baby laughter
+eval-5Q5R_a86vYA,5Q5R_a86vYA,test,balanced,11781,23.parquet,282,laughter,0,Laughter|Speech|Baby laughter
+eval-6jAZGb8k6tE,6jAZGb8k6tE,test,balanced,3251,06.parquet,251,laughter,0,Laughter|Baby laughter
+eval-89t0486uIfo,89t0486uIfo,test,balanced,1656,03.parquet,156,laughter,0,Laughter|Baby laughter
+eval-8v9ggmYDE7I,8v9ggmYDE7I,test,balanced,2408,04.parquet,408,laughter,0,"Giggle|Speech|Baby laughter|Inside, small room"
+eval-BokrfYASP28,BokrfYASP28,test,balanced,5327,10.parquet,327,laughter,0,Laughter|Baby laughter
+eval-C4YkkL6W_ow,C4YkkL6W_ow,test,balanced,5490,10.parquet,490,laughter,0,Baby laughter
+eval-CT7CrLxIuQI,CT7CrLxIuQI,test,balanced,5621,11.parquet,121,laughter,0,Belly laugh|Baby laughter
+eval-EFdgfTqdF3Y,EFdgfTqdF3Y,test,balanced,7780,15.parquet,281,laughter,0,"Laughter|Chuckle, chortle|Baby laughter"
+eval-H5rRqioLDxY,H5rRqioLDxY,test,balanced,9852,19.parquet,353,laughter,0,Laughter|Giggle|Speech|Baby laughter
+eval-IlDRFxrDWw8,IlDRFxrDWw8,test,balanced,2973,05.parquet,473,laughter,0,Laughter|Baby laughter
+eval-KcWPqFhrna0,KcWPqFhrna0,test,balanced,11207,22.parquet,208,laughter,0,"Laughter|Giggle|Chuckle, chortle|Speech|Baby laughter"
+eval-LhL0H-LI8SE,LhL0H-LI8SE,test,balanced,4165,08.parquet,165,laughter,0,Laughter|Speech|Baby laughter
+eval-LvpgSdHLuCY,LvpgSdHLuCY,test,balanced,376,00.parquet,376,laughter,0,"Speech|Baby laughter|Inside, small room"
+eval-OxbHUMFOxnk,OxbHUMFOxnk,test,balanced,2740,05.parquet,240,laughter,0,"Giggle|Chuckle, chortle|Speech|Baby laughter"
+eval-RF3rog2YjYw,RF3rog2YjYw,test,balanced,8203,16.parquet,204,laughter,0,"Music|Giggle|Chuckle, chortle|Baby laughter"
+eval-RaC_D7KYVPw,RaC_D7KYVPw,test,balanced,8250,16.parquet,251,laughter,0,Baby laughter
+eval-Sb5nf9DkzTs,Sb5nf9DkzTs,test,balanced,1591,03.parquet,91,laughter,0,Laughter|Giggle|Baby laughter
+eval-VJ9E_Td0_dk,VJ9E_Td0_dk,test,balanced,10343,20.parquet,344,laughter,0,"Chuckle, chortle|Snicker|Speech|Baby laughter"
+eval-VwcaDl7eg30,VwcaDl7eg30,test,balanced,6393,12.parquet,393,laughter,0,Speech|Baby laughter
+eval-WDoZneKkmVg,WDoZneKkmVg,test,balanced,10430,20.parquet,431,laughter,0,Laughter|Snicker|Baby laughter
+eval-WGuc_McKm_4,WGuc_McKm_4,test,balanced,10449,20.parquet,450,laughter,0,Snicker|Belly laugh|Baby laughter
+eval-ZZ6GRocWW38,ZZ6GRocWW38,test,balanced,12311,24.parquet,312,laughter,0,Laughter|Speech|Baby laughter
+eval-bV8qnp-Vos8,bV8qnp-Vos8,test,balanced,12896,25.parquet,397,laughter,0,"Speech|Baby laughter|Inside, small room"
+eval-e8iKX9r6nEA,e8iKX9r6nEA,test,balanced,4185,08.parquet,185,laughter,0,Belly laugh|Speech|Baby laughter
+eval-ekhsfZpce0c,ekhsfZpce0c,test,balanced,4412,08.parquet,412,laughter,0,Laughter|Giggle|Speech|Baby laughter
+eval-gklbB7TYoK4,gklbB7TYoK4,test,balanced,13701,27.parquet,202,laughter,0,"Chuckle, chortle|Baby laughter"
+eval-hOua7RdPg38,hOua7RdPg38,test,balanced,496,00.parquet,496,laughter,0,Laughter|Baby laughter
+eval-iROgD3JRJFY,iROgD3JRJFY,test,balanced,6518,13.parquet,19,laughter,0,Laughter|Speech|Baby laughter
+eval-iXNnJE6gNEk,iXNnJE6gNEk,test,balanced,6537,13.parquet,38,laughter,0,"Laughter|Music|Baby laughter|Inside, small room"
+eval-lehPGCdtNmY,lehPGCdtNmY,test,balanced,6055,12.parquet,55,laughter,0,"Laughter|Chuckle, chortle|Baby laughter"
+eval-oPBrZeFpToY,oPBrZeFpToY,test,balanced,14940,29.parquet,441,laughter,0,Speech|Baby laughter
+eval-oWr0gGzyG98,oWr0gGzyG98,test,balanced,14971,29.parquet,472,laughter,0,Speech|Baby laughter
+eval-oqOyiPlZVDw,oqOyiPlZVDw,test,balanced,9205,18.parquet,206,laughter,0,Laughter|Belly laugh|Speech|Baby laughter
+eval-p32OC97aNqc,p32OC97aNqc,test,balanced,15012,30.parquet,13,laughter,0,"Chuckle, chortle|Baby laughter"
+eval-qilVdOks5WY,qilVdOks5WY,test,balanced,15187,30.parquet,188,laughter,0,Laughter|Bouncing|Speech|Baby laughter
+eval-sBDA78U_dps,sBDA78U_dps,test,balanced,10226,20.parquet,227,laughter,0,Baby laughter
+eval-sSJAzADv_pw,sSJAzADv_pw,test,balanced,15606,31.parquet,107,laughter,0,"Chuckle, chortle|Baby laughter"
+eval-sbZ5Ls141fg,sbZ5Ls141fg,test,balanced,15648,31.parquet,149,laughter,0,Giggle|Baby laughter
+eval-v6-yXkylPW0,v6-yXkylPW0,test,balanced,16203,32.parquet,204,laughter,0,Laughter|Speech|Baby laughter
+eval-wTduj6YOVuU,wTduj6YOVuU,test,balanced,16505,33.parquet,6,laughter,0,"Baby laughter|Inside, small room"
+eval-xlDCxKFtteE,xlDCxKFtteE,test,balanced,16805,33.parquet,306,laughter,0,Laughter|Speech|Baby laughter
+eval-yJoELHadsvo,yJoELHadsvo,test,balanced,10480,20.parquet,481,laughter,0,Laughter|Snicker|Belly laugh|Baby laughter
+eval-yc4mmvlO39M,yc4mmvlO39M,test,balanced,10734,21.parquet,235,laughter,0,Laughter|Snicker|Speech|Baby laughter
+eval--ji1W2uf7iM,-ji1W2uf7iM,test,balanced,6784,13.parquet,285,other,0,Engine|Heavy engine (low frequency)
+eval--qxw8nbLj_0,-qxw8nbLj_0,test,balanced,6832,13.parquet,333,other,0,Waterfall
+eval--suGlxVxdCM,-suGlxVxdCM,test,balanced,6840,13.parquet,341,other,1,Traditional music|Music|Speech
+eval--z4OZ7ls5Bo,-z4OZ7ls5Bo,test,balanced,6868,13.parquet,369,other,1,Music|Musical instrument|Ukulele|Speech|Plucked string instrument
+eval-0ylr6p_m4p0,0ylr6p_m4p0,test,balanced,7140,14.parquet,141,other,1,"Crunch|Speech|Inside, small room"
+eval-1VRZ08sblVw,1VRZ08sblVw,test,balanced,7323,14.parquet,324,other,0,"Roar|Pig|Animal|Inside, large room or hall"
+eval-1isuXShxzOY,1isuXShxzOY,test,balanced,7404,14.parquet,405,other,0,Telephone bell ringing|Sound effect
+eval-2I0ns0crmrA,2I0ns0crmrA,test,balanced,9277,18.parquet,278,other,0,"Cat|Domestic animals, pets|Caterwaul|Animal"
+eval-2uagA3ujRtM,2uagA3ujRtM,test,balanced,66,00.parquet,66,other,0,Purr|Music
+eval-3oYSlw6l0XA,3oYSlw6l0XA,test,balanced,9604,19.parquet,105,other,1,Computer keyboard|Speech
+eval-3uuyQ4O0L68,3uuyQ4O0L68,test,balanced,9708,19.parquet,209,other,0,Brass instrument|French horn
+eval-4isFtP23Sh0,4isFtP23Sh0,test,balanced,11434,22.parquet,435,other,0,"Cat|Domestic animals, pets|Meow|Caterwaul|Animal"
+eval-5-SzNKBcPWs,5-SzNKBcPWs,test,balanced,11685,23.parquet,186,other,0,"Domestic animals, pets|Bow-wow|Dog|Animal|Whimper (dog)"
+eval-7LWqCLxcNXc,7LWqCLxcNXc,test,balanced,804,01.parquet,304,other,1,"Engine|Accelerating, revving, vroom|Speech|Engine starting"
+eval-7_q36NyJtQY,7_q36NyJtQY,test,balanced,874,01.parquet,374,other,0,Flamenco|Music|Music of Latin America
+eval-8LqIRaKUo2M,8LqIRaKUo2M,test,balanced,1703,03.parquet,203,other,0,Noise|White noise
+eval-8jDanS4ZzRc,8jDanS4ZzRc,test,balanced,1789,03.parquet,289,other,0,Music|Orchestra|Classical music
+eval-977gktKZYhA,977gktKZYhA,test,balanced,2470,04.parquet,470,other,1,Music|Speech|Funny music
+eval-9FttNi9-S1E,9FttNi9-S1E,test,balanced,2512,05.parquet,12,other,0,Environmental noise
+eval-AhhJYe2nUdU,AhhJYe2nUdU,test,balanced,3961,07.parquet,461,other,1,"Foghorn|Music|Speech|Outside, rural or natural"
+eval-AzdQtHx0rJ8,AzdQtHx0rJ8,test,balanced,4647,09.parquet,147,other,0,Noise
+eval-BCVmSKS_LRw,BCVmSKS_LRw,test,balanced,4725,09.parquet,225,other,0,Microwave oven
+eval-BCkQB86s3Uw,BCkQB86s3Uw,test,balanced,4726,09.parquet,226,other,1,Music|Speech|Music of Latin America|Bluegrass|Salsa music|Vocal music
+eval-CAL5CgkKkR4,CAL5CgkKkR4,test,balanced,5524,11.parquet,24,other,0,Gospel music|Country|Music|Song|Bluegrass
+eval-CjO1ZZZI8CE,CjO1ZZZI8CE,test,balanced,5737,11.parquet,237,other,1,"Female speech, woman speaking|Music|Bang|Speech"
+eval-CkgzMSbE68M,CkgzMSbE68M,test,balanced,5742,11.parquet,242,other,0,Music|Ping
+eval-DB38NRSHw9A,DB38NRSHw9A,test,balanced,5902,11.parquet,402,other,1,"Music|Male speech, man speaking|Soul music|Male singing"
+eval-EAJT9Bk_GeQ,EAJT9Bk_GeQ,test,balanced,7754,15.parquet,255,other,0,Brass instrument|French horn
+eval-EL2DtgPD4J4,EL2DtgPD4J4,test,balanced,7798,15.parquet,299,other,0,Scratching (performance technique)|Music|Song|Trance music
+eval-FWIGDgq_nnM,FWIGDgq_nnM,test,balanced,9020,18.parquet,21,other,0,Blender
+eval-FcUVtXJMkJs,FcUVtXJMkJs,test,balanced,9113,18.parquet,114,other,1,Screaming|Music|Speech
+eval-G4RkOGp9qSk,G4RkOGp9qSk,test,balanced,161,00.parquet,161,other,0,Creak
+eval-GgfC5ai08Ok,GgfC5ai08Ok,test,balanced,9484,18.parquet,485,other,1,Pant|Speech
+eval-GkpUU3VX4wQ,GkpUU3VX4wQ,test,balanced,1371,02.parquet,371,other,1,Bicycle|Music|Vehicle|Speech
+eval-H5iBnsKsKMM,H5iBnsKsKMM,test,balanced,9854,19.parquet,355,other,0,Vacuum cleaner
+eval-H6IHH1g5dOc,H6IHH1g5dOc,test,balanced,9861,19.parquet,362,other,1,Scratch|Speech
+eval-JIr5cdoE9d8,JIr5cdoE9d8,test,balanced,3106,06.parquet,106,other,0,Sanding|Rub
+eval-JSLqi_TsMzs,JSLqi_TsMzs,test,balanced,10586,21.parquet,87,other,0,Music|Boom
+eval-Jcxg_QuHyYE,Jcxg_QuHyYE,test,balanced,10629,21.parquet,130,other,0,Typewriter
+eval-K6UW_LgkIjs,K6UW_LgkIjs,test,balanced,10695,21.parquet,196,other,1,Crow|Caw|Speech|Animal
+eval-KICjOcrJJDo,KICjOcrJJDo,test,balanced,10808,21.parquet,309,other,1,Gurgling|Speech
+eval-LadgIxZu8Oc,LadgIxZu8Oc,test,balanced,4133,08.parquet,133,other,0,Background music|Theme music|Heavy metal|Music|Progressive rock
+eval-LsBCiA7jkHI,LsBCiA7jkHI,test,balanced,361,00.parquet,361,other,1,"Basketball bounce|Male speech, man speaking|Bouncing|Chuckle, chortle|Speech"
+eval-LvCAkhwFat4,LvCAkhwFat4,test,balanced,373,00.parquet,373,other,0,Throbbing
+eval-MtD-tm_ovV4,MtD-tm_ovV4,test,balanced,1859,03.parquet,359,other,0,Cupboard open or close
+eval-My0YmR6tYAk,My0YmR6tYAk,test,balanced,1234,02.parquet,234,other,0,Vacuum cleaner
+eval-NKvL6apPfhw,NKvL6apPfhw,test,balanced,1970,03.parquet,470,other,0,Hoot|Owl
+eval-NQ6KHDqUyDA,NQ6KHDqUyDA,test,balanced,1987,03.parquet,487,other,1,Machine gun|Field recording|Rustle|Speech
+eval-NgJ7yS3_Ats,NgJ7yS3_Ats,test,balanced,2005,04.parquet,5,other,1,Conversation
+eval-NnrKbNzRNhY,NnrKbNzRNhY,test,balanced,2031,04.parquet,31,other,0,"Roar|Roaring cats (lions, tigers)|Animal|Outside, rural or natural"
+eval-O48uyEFNxCU,O48uyEFNxCU,test,balanced,1040,02.parquet,40,other,0,Sidetone
+eval-O66lIRbF4Gw,O66lIRbF4Gw,test,balanced,1304,02.parquet,304,other,0,House music|Music|Techno|Trance music|Dance music|Electronica
+eval-PVgL5wFOKMs,PVgL5wFOKMs,test,balanced,4820,09.parquet,320,other,1,Skateboard|Speech
+eval-PwqSLPyi3X0,PwqSLPyi3X0,test,balanced,1171,02.parquet,171,other,1,"Ice cream truck, ice cream van|Music|Vehicle|Speech"
+eval-RoCgDJzPKB0,RoCgDJzPKB0,test,balanced,8436,16.parquet,437,other,1,"Ping|Speech|Inside, small room"
+eval-SZdw5GjwVD0,SZdw5GjwVD0,test,balanced,1588,03.parquet,88,other,0,Mantra
+eval-S__C4GPMIsg,S__C4GPMIsg,test,balanced,1586,03.parquet,86,other,0,Tubular bells|Water
+eval-T4Dtdt-NDew,T4Dtdt-NDew,test,balanced,8685,17.parquet,186,other,1,Music|Thunk|Speech
+eval-T5Nk8hPJYZY,T5Nk8hPJYZY,test,balanced,8687,17.parquet,188,other,1,Gargling|Speech
+eval-Ti0Ck0xTdw4,Ti0Ck0xTdw4,test,balanced,8828,17.parquet,329,other,0,Computer keyboard|Typing
+eval-Tr9Xd0qwVrU,Tr9Xd0qwVrU,test,balanced,8861,17.parquet,362,other,1,Music|Speech|Steelpan
+eval-U3m1q3tZ6so,U3m1q3tZ6so,test,balanced,8919,17.parquet,420,other,1,Thunk|Speech
+eval-UR-2P-NHz1w,UR-2P-NHz1w,test,balanced,2294,04.parquet,294,other,0,"Cattle, bovinae|Moo|Livestock, farm animals, working animals"
+eval-V5XgEYlwJr0,V5XgEYlwJr0,test,balanced,9784,19.parquet,285,other,1,Keys jangling|Music|Speech
+eval-VTwVF3xRSWg,VTwVF3xRSWg,test,balanced,11612,23.parquet,113,other,1,Vehicle|Speech|Air brake|Car
+eval-VdSWxXZ2Hi4,VdSWxXZ2Hi4,test,balanced,11665,23.parquet,166,other,0,Wild animals|Animal
+eval-W7U-glgu4GM,W7U-glgu4GM,test,balanced,10408,20.parquet,409,other,0,Music|Tender music
+eval-XHJ4VSvbZxY,XHJ4VSvbZxY,test,balanced,8540,17.parquet,41,other,0,Engine|Light engine (high frequency)
+eval-XO1wG3ne_Cw,XO1wG3ne_Cw,test,balanced,8572,17.parquet,73,other,1,"Canidae, dogs, wolves|Music|Bark|Yip|Bow-wow|Speech|Dog"
+eval-XuaJVdMCCoU,XuaJVdMCCoU,test,balanced,11268,22.parquet,269,other,1,"Canidae, dogs, wolves|Bark|Yip|Bow-wow|Speech|Dog"
+eval-YfeXdgLNp8E,YfeXdgLNp8E,test,balanced,11898,23.parquet,399,other,1,Scissors|Speech
+eval-ZopQlxu4190,ZopQlxu4190,test,balanced,3549,07.parquet,49,other,1,Sniff|Speech
+eval-_uNDm6YfN2k,_uNDm6YfN2k,test,balanced,12542,25.parquet,43,other,1,Music|Speech|Ambient music
+eval-aWzHvxPoWdo,aWzHvxPoWdo,test,balanced,12637,25.parquet,138,other,1,Chatter|Speech
+eval-ayrzdxBwzGw,ayrzdxBwzGw,test,balanced,12694,25.parquet,195,other,1,Rustling leaves|Speech
+eval-c6FaBM2Hk-s,c6FaBM2Hk-s,test,balanced,13040,26.parquet,41,other,1,Speech|Breathing
+eval-c9JyKnsegog,c9JyKnsegog,test,balanced,13054,26.parquet,55,other,0,Bell|Music
+eval-cwl47x100hc,cwl47x100hc,test,balanced,13168,26.parquet,169,other,1,"Burst, pop|Speech"
+eval-dR3KEENsVbs,dR3KEENsVbs,test,balanced,13293,26.parquet,294,other,0,"Marimba, xylophone|Glockenspiel|Mallet percussion"
+eval-eOrV9yNuT3o,eOrV9yNuT3o,test,balanced,4245,08.parquet,245,other,1,Music|Squawk|Speech
+eval-fUgj-aL6EXg,fUgj-aL6EXg,test,balanced,4598,09.parquet,98,other,1,Speech|Maraca
+eval-fYawTIgEDzg,fYawTIgEDzg,test,balanced,4625,09.parquet,125,other,1,Cash register|Speech
+eval-fYhJdb8ka3k,fYhJdb8ka3k,test,balanced,4627,09.parquet,127,other,1,Computer keyboard|Typing|Clicking|Speech
+eval-fsXfBoNcLeM,fsXfBoNcLeM,test,balanced,13542,27.parquet,43,other,0,Music|Rapping|Soundtrack music
+eval-g4qJi2tipZ8,g4qJi2tipZ8,test,balanced,13588,27.parquet,89,other,1,"Power windows, electric windows|Speech"
+eval-gFs6lRAQsLg,gFs6lRAQsLg,test,balanced,13758,27.parquet,259,other,1,Whispering|Speech
+eval-gJrGOmIXXAg,gJrGOmIXXAg,test,balanced,13776,27.parquet,277,other,1,Music|Speech|Sad music
+eval-gQby3qzwwQw,gQby3qzwwQw,test,balanced,13614,27.parquet,115,other,0,Turkey|Fowl|Gobble
+eval-gotJrqh0V3w,gotJrqh0V3w,test,balanced,13714,27.parquet,215,other,0,"Domestic animals, pets|Pig|Animal|Oink"
+eval-gqwjKbcfNBY,gqwjKbcfNBY,test,balanced,5020,10.parquet,20,other,1,Music|Shatter|Speech
+eval-hBEbsEs2keg,hBEbsEs2keg,test,balanced,5114,10.parquet,114,other,0,Mechanical fan
+eval-hSpKgT1yjdE,hSpKgT1yjdE,test,balanced,511,01.parquet,11,other,1,Cash register|Speech
+eval-idJsQ3F071k,idJsQ3F071k,test,balanced,604,01.parquet,104,other,1,Music|Speech|Sitar
+eval-ikbhFSG2pEs,ikbhFSG2pEs,test,balanced,636,01.parquet,136,other,1,Wheeze|Speech
+eval-jkZx77by3hs,jkZx77by3hs,test,balanced,13928,27.parquet,429,other,0,"Domestic animals, pets|Animal|Outside, urban or manmade|Whimper (dog)"
+eval-kESpiySmWeY,kESpiySmWeY,test,balanced,14037,28.parquet,38,other,1,Music|Writing|Speech
+eval-kIYqf7kHzFU,kIYqf7kHzFU,test,balanced,9059,18.parquet,60,other,0,"Chewing, mastication|Domestic animals, pets|Biting|Dog|Animal"
+eval-kb3tfk8dxvU,kb3tfk8dxvU,test,balanced,14125,28.parquet,126,other,0,"Gunshot, gunfire|Artillery fire"
+eval-mGDESramugY,mGDESramugY,test,balanced,14444,28.parquet,445,other,0,"Railroad car, train wagon|Train whistle|Rail transport|Train"
+eval-oiEVwxN5J0k,oiEVwxN5J0k,test,balanced,9180,18.parquet,181,other,0,Throbbing|Hum
+eval-ow142EaHyec,ow142EaHyec,test,balanced,9222,18.parquet,223,other,0,"Power windows, electric windows"
+eval-p85b0fQ7r48,p85b0fQ7r48,test,balanced,15021,30.parquet,22,other,1,Yip|Speech
+eval-qaCD3TSTn2k,qaCD3TSTn2k,test,balanced,15151,30.parquet,152,other,1,Knock|Speech
+eval-qoAgI0zz8qI,qoAgI0zz8qI,test,balanced,15200,30.parquet,201,other,1,Quack|Duck|Speech
+eval-rzsynvpZKMg,rzsynvpZKMg,test,balanced,10174,20.parquet,175,other,1,Music|Run|Speech
+eval-sEdYKxSLiIQ,sEdYKxSLiIQ,test,balanced,10235,20.parquet,236,other,1,"Telephone dialing, DTMF|Speech"
+eval-sb9-EqCs9GU,sb9-EqCs9GU,test,balanced,15651,31.parquet,152,other,0,Whip
+eval-se2wthqyCps,se2wthqyCps,test,balanced,15659,31.parquet,160,other,1,Pant|Speech|Animal
+eval-taf_ov4MPIM,taf_ov4MPIM,test,balanced,15750,31.parquet,251,other,0,Whistle
+eval-tqmDKJ4ubns,tqmDKJ4ubns,test,balanced,15793,31.parquet,294,other,1,"Crowd|Hubbub, speech noise, speech babble|Speech"
+eval-tuL0hAaeb_I,tuL0hAaeb_I,test,balanced,15806,31.parquet,307,other,1,Bass guitar|Reverberation|Electric guitar|Guitar|Music|Musical instrument|Strum|Speech|Distortion
+eval-txLCmaBJsl0,txLCmaBJsl0,test,balanced,15816,31.parquet,317,other,0,Splinter|Wood
+eval-uegvMPjZizA,uegvMPjZizA,test,balanced,16116,32.parquet,117,other,1,Run|Speech
+eval-um7sroRk5pM,um7sroRk5pM,test,balanced,16134,32.parquet,135,other,0,Sneeze
+eval-vSwxayAGuaM,vSwxayAGuaM,test,balanced,16285,32.parquet,286,other,1,Drum and bass|Music|Dubstep|Speech
+eval-wRKCb1rOGT8,wRKCb1rOGT8,test,balanced,16497,32.parquet,498,other,0,Jackhammer
+eval-wT2Y0DCq5LI,wT2Y0DCq5LI,test,balanced,16507,33.parquet,8,other,0,Music|Bluegrass
+eval-zJmqXI_AOyE,zJmqXI_AOyE,test,balanced,16984,33.parquet,485,other,0,Music|Pulse
+eval-zlH9KxAhP5Q,zlH9KxAhP5Q,test,balanced,17095,34.parquet,96,other,0,"Wild animals|Growling|Animal|Outside, rural or natural"
+eval-ztHoEQYDLDo,ztHoEQYDLDo,test,balanced,17123,34.parquet,124,other,1,"Beep, bleep|Speech"

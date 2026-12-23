@@ -1,0 +1,7 @@
+# Local data and run outputs never ship: audio, features, raw model replies, review pages.
+# Anchored with a leading slash so src/listening_panel/data/ stays tracked.
+/data/
+/runs/
+/features/
+/review/
+*.wav

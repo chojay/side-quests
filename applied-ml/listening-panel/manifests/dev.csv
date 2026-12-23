@@ -1,0 +1,94 @@
+clip_id,video_id,split,config,offset,shard,row_in_shard,task_class,hard_negative,human_labels
+bal_train-C1SqNwR-SFA,C1SqNwR-SFA,train,balanced,6877,13.parquet,377,babbling,0,Babbling
+bal_train-DQsIqraI1zk,DQsIqraI1zk,train,balanced,8050,16.parquet,50,babbling,0,Babbling
+bal_train-Gmb2nLsvh4A,Gmb2nLsvh4A,train,balanced,9752,19.parquet,252,babbling,0,Babbling|Speech
+bal_train-ONns3NeieFo,ONns3NeieFo,train,balanced,6549,13.parquet,49,babbling,0,"Babbling|Inside, small room"
+bal_train-TxWaRgpfg4c,TxWaRgpfg4c,train,balanced,14301,28.parquet,301,babbling,0,Babbling
+bal_train-b7etZ94Mhrw,b7etZ94Mhrw,train,balanced,15401,30.parquet,401,babbling,0,Babbling
+bal_train-hxWBWPSw5vM,hxWBWPSw5vM,train,balanced,16989,33.parquet,490,babbling,0,Babbling|Speech
+bal_train-4T8CwKAxfUo,4T8CwKAxfUo,train,balanced,5772,11.parquet,272,child_speech,0,"Whimper|Speech|Child speech, kid speaking"
+bal_train-6s-smRjmHYM,6s-smRjmHYM,train,balanced,1778,03.parquet,278,child_speech,0,"Speech|Child speech, kid speaking|Children playing"
+bal_train-8DNABRM6e_8,8DNABRM6e_8,train,balanced,3712,07.parquet,212,child_speech,0,"Speech|Hands|Child speech, kid speaking"
+bal_train-C_mHhn4eT10,C_mHhn4eT10,train,balanced,5601,11.parquet,101,child_speech,0,"Laughter|Giggle|Chuckle, chortle|Belly laugh|Child speech, kid speaking"
+bal_train-E9etGzNH2SM,E9etGzNH2SM,train,balanced,8268,16.parquet,268,child_speech,0,"Speech|Clapping|Child speech, kid speaking"
+bal_train-F-t8HpmOTHc,F-t8HpmOTHc,train,balanced,8859,17.parquet,359,child_speech,0,"Giggle|Speech|Child speech, kid speaking|Inside, small room"
+bal_train-Ht_IiMEbMJk,Ht_IiMEbMJk,train,balanced,11091,22.parquet,91,child_speech,0,"Screaming|Speech|Child speech, kid speaking"
+bal_train-JBgtz6f5jc8,JBgtz6f5jc8,train,balanced,2231,04.parquet,231,child_speech,0,"Beep, bleep|Speech|Child speech, kid speaking"
+bal_train-MUe8AMMhRtw,MUe8AMMhRtw,train,balanced,13354,26.parquet,354,child_speech,0,"Belly laugh|Speech|Child speech, kid speaking|Inside, small room"
+bal_train-MtnCg2VdOA8,MtnCg2VdOA8,train,balanced,13463,26.parquet,463,child_speech,0,"Pant|Child speech, kid speaking"
+bal_train-RPa4bZKdIDM,RPa4bZKdIDM,train,balanced,8470,16.parquet,470,child_speech,0,"Speech|Child speech, kid speaking|Children playing"
+bal_train-SwaMPxI4Nck,SwaMPxI4Nck,train,balanced,11623,23.parquet,123,child_speech,0,"Finger snapping|Music|Speech|Child speech, kid speaking|Inside, small room"
+bal_train-Tr7pmnO3eHo,Tr7pmnO3eHo,train,balanced,14274,28.parquet,274,child_speech,0,"Ice cream truck, ice cream van|Music|Speech|Child speech, kid speaking"
+bal_train-Ui7cpdCF6iw,Ui7cpdCF6iw,train,balanced,12358,24.parquet,358,child_speech,0,"Splash, splatter|Speech|Stream|Child speech, kid speaking"
+bal_train-d-CizMuk6wE,d-CizMuk6wE,train,balanced,15717,31.parquet,217,child_speech,0,"Speech|Child speech, kid speaking|Children playing"
+bal_train-dzQKv9pF09s,dzQKv9pF09s,train,balanced,15967,31.parquet,467,child_speech,0,"Wail, moan|Speech|Child speech, kid speaking"
+bal_train-pBbg1Q5AxQM,pBbg1Q5AxQM,train,balanced,2534,05.parquet,34,child_speech,0,"Music|Giggle|Speech|Child speech, kid speaking|Inside, small room"
+bal_train-qX9nqHZRA-w,qX9nqHZRA-w,train,balanced,3302,06.parquet,302,child_speech,0,"Speech|Hands|Child speech, kid speaking|Inside, small room"
+bal_train-yhbpAGdv_d8,yhbpAGdv_d8,train,balanced,817,01.parquet,317,child_speech,0,"Music|Music for children|Speech|Child speech, kid speaking|Boing"
+bal_train-yj8q-HS3eKU,yj8q-HS3eKU,train,balanced,822,01.parquet,322,child_speech,0,"Humming|Speech|Child speech, kid speaking"
+bal_train-6XOsBs2rZRg,6XOsBs2rZRg,train,balanced,3450,06.parquet,450,cry,0,"Whimper|Speech|Baby cry, infant cry"
+bal_train-XeqE7ZHdJZg,XeqE7ZHdJZg,train,balanced,337,00.parquet,337,cry,0,"Baby cry, infant cry"
+bal_train-YBiSoKph78E,YBiSoKph78E,train,balanced,13935,27.parquet,435,cry,0,"Baby cry, infant cry"
+bal_train-Zod0m8VClJA,Zod0m8VClJA,train,balanced,14389,28.parquet,389,cry,0,"Speech|Baby cry, infant cry"
+bal_train-f3vRQc2w_Nk,f3vRQc2w_Nk,train,balanced,16064,32.parquet,65,cry,0,"Crying, sobbing|Speech|Baby cry, infant cry|Inside, small room"
+bal_train-jmTwDCJDNUU,jmTwDCJDNUU,train,balanced,17466,34.parquet,467,cry,0,"Speech|Baby cry, infant cry"
+bal_train-pjs71n72xYM,pjs71n72xYM,train,balanced,2962,05.parquet,462,cry,0,"Music|Whimper|Baby cry, infant cry"
+bal_train-s1fxGZUobaw,s1fxGZUobaw,train,balanced,6197,12.parquet,197,cry,0,"Crying, sobbing|Speech|Baby cry, infant cry"
+bal_train-zY1LJu1j4zw,zY1LJu1j4zw,train,balanced,11004,22.parquet,4,cry,0,"Baby cry, infant cry"
+bal_train-3dh5bfCN4Hs,3dh5bfCN4Hs,train,balanced,435,00.parquet,435,laughter,0,Laughter|Belly laugh|Speech|Baby laughter
+bal_train-EduyXGoXoB4,EduyXGoXoB4,train,balanced,8753,17.parquet,253,laughter,0,Laughter|Wheeze|Speech|Baby laughter
+bal_train-G3SFVKf_jNk,G3SFVKf_jNk,train,balanced,9960,19.parquet,460,laughter,0,Laughter|Baby laughter
+bal_train-LyKZes38XXw,LyKZes38XXw,train,balanced,11500,23.parquet,0,laughter,0,Baby laughter
+bal_train-XKi2-b3YrWY,XKi2-b3YrWY,train,balanced,242,00.parquet,242,laughter,0,"Speech|Baby laughter|Inside, small room"
+bal_train-gODO5JO0r2U,gODO5JO0r2U,train,balanced,16563,33.parquet,64,laughter,0,Speech|Baby laughter
+bal_train-gflxubunxyk,gflxubunxyk,train,balanced,16579,33.parquet,80,laughter,0,Laughter|Baby laughter
+bal_train-kGA7MEPfO-4,kGA7MEPfO-4,train,balanced,17510,35.parquet,11,laughter,0,Laughter|Speech|Baby laughter
+bal_train-q8BoTGixCYM,q8BoTGixCYM,train,balanced,3255,06.parquet,255,laughter,0,Belly laugh|Baby laughter
+bal_train--R9gJXtS07g,-R9gJXtS07g,train,balanced,176,00.parquet,176,other,0,Music|Rumble
+bal_train-02q5C77_xeQ,02q5C77_xeQ,train,balanced,1314,02.parquet,314,other,1,"Domestic animals, pets|Walk, footsteps|Speech|Dog|Animal"
+bal_train-0ZqLJ1n7gAs,0ZqLJ1n7gAs,train,balanced,2095,04.parquet,95,other,1,Music|Skidding|Speech
+bal_train-1812KIJ0V60,1812KIJ0V60,train,balanced,3127,06.parquet,127,other,0,Clatter
+bal_train-1QN_iWjfMOc,1QN_iWjfMOc,train,balanced,4643,09.parquet,143,other,1,"Wild animals|Speech|Roaring cats (lions, tigers)|Animal"
+bal_train-1caCiNiUErA,1caCiNiUErA,train,balanced,4525,09.parquet,25,other,0,Drum and bass
+bal_train-1l37vMB7dic,1l37vMB7dic,train,balanced,4709,09.parquet,209,other,1,Speech|Sewing machine
+bal_train-5CuiNWUdq7s,5CuiNWUdq7s,train,balanced,1062,02.parquet,62,other,0,Singing|Flamenco|Music
+bal_train-5GQW_-DdCUg,5GQW_-DdCUg,train,balanced,1081,02.parquet,81,other,1,Music|Shuffle|Speech
+bal_train-8GlYa7-jfR0,8GlYa7-jfR0,train,balanced,3726,07.parquet,226,other,0,Mantra|Music
+bal_train-93b0scnqSOw,93b0scnqSOw,train,balanced,3786,07.parquet,286,other,0,"Bird|Bird vocalization, bird call, bird song|Coo|Pigeon, dove"
+bal_train-9rwfy8B5EB8,9rwfy8B5EB8,train,balanced,5803,11.parquet,303,other,0,Bark|Bow-wow|Dog
+bal_train-AGyxlgx7DFU,AGyxlgx7DFU,train,balanced,6324,12.parquet,324,other,1,Speech|Boiling
+bal_train-BLUr0EbKpRE,BLUr0EbKpRE,train,balanced,5088,10.parquet,88,other,1,"Giggle|Speech|Inside, small room"
+bal_train-Bcs-E6kVjqQ,Bcs-E6kVjqQ,train,balanced,5460,10.parquet,460,other,0,Singing|Gospel music|Christian music|Music
+bal_train-CUw2l7PXCyY,CUw2l7PXCyY,train,balanced,5567,11.parquet,67,other,1,Water|Speech|Gush
+bal_train-D2rHn_pXeoQ,D2rHn_pXeoQ,train,balanced,8578,17.parquet,78,other,1,"Walk, footsteps|Speech"
+bal_train-EFlGHxV5WsY,EFlGHxV5WsY,train,balanced,8291,16.parquet,291,other,0,Country|Bluegrass
+bal_train-EwAUvy_WqaI,EwAUvy_WqaI,train,balanced,8846,17.parquet,346,other,0,Singing|Music|Shout
+bal_train-FoINA-FzVy0,FoINA-FzVy0,train,balanced,9885,19.parquet,385,other,1,Door|Sliding door|Speech
+bal_train-FrAE1CA4Qus,FrAE1CA4Qus,train,balanced,9892,19.parquet,392,other,0,"Trickle, dribble"
+bal_train-H7VNG9Xg4Zc,H7VNG9Xg4Zc,train,balanced,12562,25.parquet,62,other,1,Alarm clock|Speech
+bal_train-I8hY2m2cA5A,I8hY2m2cA5A,train,balanced,11168,22.parquet,168,other,0,Music|A capella
+bal_train-KCvg8-jPHa0,KCvg8-jPHa0,train,balanced,12143,24.parquet,143,other,0,Clarinet
+bal_train-KzysnaV09xg,KzysnaV09xg,train,balanced,9549,19.parquet,49,other,1,Electric toothbrush|Speech
+bal_train-ME1RvMwv16g,ME1RvMwv16g,train,balanced,12831,25.parquet,331,other,0,"Skidding|Vehicle|Tire squeal|Car|Race car, auto racing"
+bal_train-NkFdbUx87ko,NkFdbUx87ko,train,balanced,6357,12.parquet,357,other,0,Typewriter
+bal_train-Nl-6JeBbYRo,Nl-6JeBbYRo,train,balanced,6360,12.parquet,360,other,0,"Music|Thunk|Inside, small room"
+bal_train-OLA6yUdoTyo,OLA6yUdoTyo,train,balanced,6649,13.parquet,149,other,0,Fire|Wind|Wind noise (microphone)
+bal_train-QzWWBi7grhw,QzWWBi7grhw,train,balanced,9197,18.parquet,197,other,0,Singing|Music|Bellow
+bal_train-TTrwxO48knw,TTrwxO48knw,train,balanced,11759,23.parquet,259,other,1,Music|Speech|Steelpan
+bal_train-Uqj2GGPVo2E,Uqj2GGPVo2E,train,balanced,12402,24.parquet,402,other,0,Blender
+bal_train-WCl93HBuj60,WCl93HBuj60,train,balanced,13161,26.parquet,161,other,0,Drum|Jazz|Music|Musical instrument|Steelpan
+bal_train-YcfGSJB1YvQ,YcfGSJB1YvQ,train,balanced,14191,28.parquet,191,other,0,Music|Soul music
+bal_train-_Rvxqek_b0E,_Rvxqek_b0E,train,balanced,14885,29.parquet,385,other,1,Vibration|Engine|Speech
+bal_train-_mM3RrrgNgA,_mM3RrrgNgA,train,balanced,14728,29.parquet,228,other,0,"Subway, metro, underground|Railroad car, train wagon|Rail transport|Train|Clickety-clack"
+bal_train-_wDUaoaGnA0,_wDUaoaGnA0,train,balanced,14765,29.parquet,265,other,0,Purr
+bal_train-aNjtfIoVzas,aNjtfIoVzas,train,balanced,15013,30.parquet,13,other,0,Bell|Music
+bal_train-bmv356vIUAc,bmv356vIUAc,train,balanced,15335,30.parquet,335,other,1,Sheep|Bleat|Speech
+bal_train-cez0fMA4jR8,cez0fMA4jR8,train,balanced,15637,31.parquet,137,other,1,Groan|Speech
+bal_train-drtbr0LpLDI,drtbr0LpLDI,train,balanced,15933,31.parquet,433,other,0,Writing
+bal_train-hZr2vG9w2x4,hZr2vG9w2x4,train,balanced,16888,33.parquet,389,other,0,Cowbell
+bal_train-iM-bJMBkakI,iM-bJMBkakI,train,balanced,17080,34.parquet,81,other,0,"Boat, Water vehicle|Motorboat, speedboat"
+bal_train-jIeVcLpruoA,jIeVcLpruoA,train,balanced,17325,34.parquet,326,other,0,"Rodents, rats, mice"
+bal_train-uCTXqZ4_pKM,uCTXqZ4_pKM,train,balanced,9303,18.parquet,303,other,0,Chainsaw
+bal_train-uM7w-qBtz3U,uM7w-qBtz3U,train,balanced,9341,18.parquet,341,other,1,"Telephone|Speech|Inside, small room"
+bal_train-w4-CNNWZUQo,w4-CNNWZUQo,train,balanced,4389,08.parquet,389,other,1,"Speech|Traffic noise, roadway noise"
+bal_train-yhfQztx6_so,yhfQztx6_so,train,balanced,815,01.parquet,315,other,0,Sawing|Wood

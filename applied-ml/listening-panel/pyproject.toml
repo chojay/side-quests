@@ -1,0 +1,26 @@
+[project]
+name = "listening-panel"
+version = "0.1.0"
+description = "Audio-language models as listeners for infant and child vocal sounds, compared with human labels and small trained models"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+  "numpy>=1.26",
+  "scipy>=1.11",
+  "soundfile>=0.12",
+  "pyarrow>=15",
+  "huggingface_hub>=0.24",
+  "scikit-learn>=1.4",
+  "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+train = ["torch>=2.3", "transformers>=4.44", "peft>=0.12"]
+dev = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
