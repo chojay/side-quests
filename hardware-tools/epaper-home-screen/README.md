@@ -135,7 +135,7 @@ A misspelled key or a wrong type stops the program at the start, with the name o
 |---|---|
 | Top level | `temperature_unit` is only the label: set it to what your Home Assistant shows, nothing is converted. `low_battery` (percent) and `co2_limit` (ppm) are the limits on the pages, `refresh_min` is the time between reads, and `stale_after_min` the age at which states count as unknown. `host` is the address to listen on; empty means all |
 | `rotation` | `pages` is a list of [page, minutes], at least 3 minutes each: e-paper makers advise 180 seconds between full refreshes. `night` has its hours, its page and its refresh time |
-| `appliances` | Anything with a state: `running_states` say when it runs. `total_min`, `ends_at`, `progress` and `place` are optional entities. Some machines are `unavailable` while they are off. If one goes straight from more than 30 minutes of that to running, nobody knows when the cycle began, so `total_min` gives it no end time and no bar, and its `ends_at` is not believed without that check. For such a machine leave `total_min` out, and the page shows `ends_at` as reported |
+| `appliances` | Anything with a state: `running_states` say when it runs. `total_min`, `ends_at`, `progress` and `place` are optional entities. Some machines are `unavailable` while they are off. The page cannot tell that from a machine that lost its connection, so it counts such a one as silent and prints its last end as "Silent, Done Tue 10:15 am". If one goes straight from more than 30 minutes of that to running, nobody knows when the cycle began, so `total_min` gives it no end time and no bar, and its `ends_at` is not believed without that check. For such a machine leave `total_min` out, and the page shows `ends_at` as reported |
 | `doors` | `auto_lock_min` is a number, `null` for "never", or left out to learn it. `locks_daily_at` is for a lock on a daily schedule |
 | `todo` | A line appears when a number is at or `below` a limit, or when a state `is` something |
 | `batteries` | Locks, leak sensors and air monitors are taken from their own sections; list the rest here. A `binary_sensor` shows OK or Low |
@@ -148,7 +148,7 @@ In the environment from the top of this page. The tests draw pages, so they need
 
 ```bash
 pip install -r requirements.txt     # if you skipped the demo
-python -m unittest                  # 118 tests, no network, no panel
+python -m unittest                  # 121 tests, no network, no panel
 ```
 
 The layout test draws 52 situations on all five pages, among them every sensor at its worst at the same moment and seven weekdays in a row, and fails if any text or bar touches another one, stands closer to a word, a bar or a box than a few pixels, crosses the edge of a box or a line, leaves the canvas or found no room.

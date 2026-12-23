@@ -146,10 +146,15 @@ class Store:
     def joined(self, name):
         """({entity: series}, when the newer read was made; 0 if there was none)."""
         reads = self.read(name + "_long"), self.read(name + "_recent")
-        long, recent = (r["data"] for r in reads)
-        end = reads[0]["t"]
-        if end < reads[1]["t"] - RECENT_S:                  # the two do not meet: the last state must not fill the hole
-            long = {e: rows + [[end, None]] for e, rows in long.items()}
+        (end, long), (read_at, recent) = ((r["t"], r["data"]) for r in reads)
+        begin, known = read_at - RECENT_S, {}               # the recent read tells about the time from `begin` to `read_at`
+        for entity, rows in long.items():
+            # Home Assistant starts each answer with the state at its begin. An entity that is not in the newer answer has no
+            # known state from there on, and if the two reads do not meet, none after the long one: its last state must not go on.
+            if rows and (end < begin or (entity not in recent and end <= read_at)):
+                rows = rows + [[end if rows[-1][0] > begin else min(end, begin), None]]
+            known[entity] = rows
+        long = known
         return {e: join(long.get(e, []), recent.get(e, [])) for e in set(long) | set(recent)}, max(r["t"] for r in reads)
 
     def snapshot(self, now):

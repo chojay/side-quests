@@ -165,6 +165,27 @@ class Layout(unittest.TestCase):
         self.assertIn("5 of 5 Silent", found)
         self.assertNotIn("Nothing Is Running", found)
 
+    def test_a_silent_appliance_with_an_earlier_end_is_not_idle_either(self):
+        """The history knows the end of its last cycle. What it does now, nobody knows."""
+        for cfg in (EXAMPLE, bigger(4, 3, 4, 7)):
+            machines = {item["status"]: item for item in cfg["appliances"]}
+            past = {s: [(demo.at(-2, 0), "off"), (demo.at(-1, 9), item["running_states"][0]), (demo.at(-1, 10, 15), "off")]
+                    for s, item in machines.items()}
+            idle = Snapshot(demo.NOW, dict(quiet_day().states, **demo.states({s: "off" for s in machines}, {})), past)
+            found = labels("running", idle, cfg)
+            self.assertLessEqual({"Nothing Is Running", "NOT RUNNING", "Done Tue 10:15 am"}, found)
+            for gone in (sorted(machines)[:1], sorted(machines)):
+                snap = silent(gone, idle)
+                found = labels("running", snap, cfg)
+                self.assertLessEqual({"NOT RUNNING, OR SILENT", "Silent, Done Tue 10:15 am"}, found)
+                self.assertNotIn("Nothing Is Running", found)
+                self.check(snap, cfg, "silent after a cycle")
+            self.assertIn("%d of %d Silent" % ((len(cfg["appliances"]),) * 2), found)
+            longest = {s: [(demo.at(-7, 9), "off"), (demo.at(-7, 10), item["running_states"][0]), (demo.at(-7, 22, 48), "off")]
+                       for s, item in machines.items()}
+            lines = {b.label for b in pages.draw("running", silent(machines, Snapshot(demo.NOW, idle.states, longest)), cfg).boxes}
+            self.assertEqual([w for w in lines if w.startswith("Silent, ") and w.endswith("...")], [])
+
     def test_a_silent_heater_shows_no_hours_and_no_cost(self):
         """Home Assistant sends "unavailable" as a row of the history. It is not zero hours, "Not Used" or free."""
         good = demo.normal_day()

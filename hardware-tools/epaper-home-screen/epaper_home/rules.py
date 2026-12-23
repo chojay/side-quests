@@ -34,13 +34,15 @@ def cycle(snap, item):
         start = None
     if any(end == stop for _, end in gaps):                 # it ended somewhere in the gap, not when it was heard again
         stop = None
-    if state not in active:         # some machines are "unavailable" when they are off: their last end still counts
+    if state not in active:         # some machines are "unavailable" when they are off: their last end is still worth a line
         if not snap.fresh:
             line = "--"
         elif state is None and was_on:
             line = SILENT
+        elif state is None:
+            line = "Silent, Done " + when(stop, snap.now) if stop else "--"
         else:
-            line = "Done " + when(stop, snap.now) if stop else "Off" if state else "--"
+            line = "Done " + when(stop, snap.now) if stop else "Off"
         return Cycle(item["name"], False, line, None)
 
     total, reported = snap.number(item.get("total_min")), snap.time(item.get("ends_at"))

@@ -58,7 +58,7 @@ class Cycles(unittest.TestCase):
     def test_not_running(self):
         past = [(at(-2, 0), "off"), (at(-1, 9), "heating"), (at(-1, 10, 15), "off")]
         self.assertEqual(self.cycle(0, 0, status="off", history=past)[1:3], (False, "Done Tue 10:15 am"))
-        self.assertEqual(self.cycle(0, 0, status="unavailable", history=past).line, "Done Tue 10:15 am")
+        self.assertEqual(self.cycle(0, 0, status="unavailable", history=past).line, "Silent, Done Tue 10:15 am")
         self.assertEqual(self.cycle(0, 0, status="unavailable", history=past[:1]).line, "--")
         self.assertEqual(rules.cycle(snapshot(history={"s": past}), self.ITEM).line, "--", "Home Assistant itself is silent")
 

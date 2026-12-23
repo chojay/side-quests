@@ -77,7 +77,7 @@ def running(c, snap, cfg):
     cycles = [rules.cycle(snap, item) for item in cfg["appliances"]]
     active = [x for x in cycles if x.running]
     big, rest = active[:2], active[2:] + [x for x in cycles if not x.running]
-    silent = sum(x.line in ("--", rules.SILENT) for x in cycles)
+    silent = sum(snap.state(item["status"]) is None for item in cfg["appliances"])      # an earlier end is not a report
     c.text(LEFT, TOP, "RUNNING NOW", "label")
     y = TOP + 28
     if not big:
@@ -105,7 +105,7 @@ def running(c, snap, cfg):
         step = min(44, (BOTTOM - y) / len(rest))
         for k, item in enumerate(rest):
             middle, room = y + step * (k + 0.5), right - LEFT - 16
-            least = min(c.width(item.line, "tiny"), room / 2)                       # a long name must leave this much
+            least = min(c.width(item.line, "tiny"), room * 0.6)                     # a long name must leave this much
             used = c.fitted(LEFT, middle, item.name, room - least, ("body", "small", "tiny"), anchor="lm")
             c.fitted(right, middle, item.line, room - used, ("body", "small", "tiny"), anchor="rm")
 

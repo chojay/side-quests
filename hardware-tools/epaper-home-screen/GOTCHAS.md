@@ -199,7 +199,8 @@ it is named.
   `test_an_all_clear_needs_every_reading`.
 - More of the same kind turned up in a search for it: "Nothing Is Running" above five silent machines, "Open a Window" with an
   outdoor sensor that is silent, "All Done" in a config that watches nothing, and "No Door Needs You" above a door that reads
-  "Open". Tests: `test_silent_appliances_are_not_idle`, `test_no_open_window_without_a_word_about_the_outdoor_air`,
+  "Open". An outside review found one that the search had missed: a silent machine counted as idle when the history knew the end
+  of its last cycle. Tests: `test_silent_appliances_are_not_idle`, `test_a_silent_appliance_with_an_earlier_end_is_not_idle_either`, `test_no_open_window_without_a_word_about_the_outdoor_air`,
   `test_nothing_is_said_about_things_that_are_not_there`, `test_unknown_and_jammed`.
 
 ## 21. One bad row, no picture

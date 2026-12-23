@@ -109,6 +109,30 @@ class Past(unittest.TestCase):
         hours = rules.hours_by_day(series, days, demo.NOW).values()
         self.assertEqual([h and h["heat"] for h in hours], [24.0, 24.0, None, None, None, None, 0.0])
 
+    def heat(self, long, recent, long_at=demo.NOW):
+        """Hours of heat on each of the last four days; the recent read, made now, begins yesterday at 6:24 am."""
+        with tempfile.TemporaryDirectory() as folder:
+            store = Store(config.prepare({}, folder))
+            store.write("climate_long", {"t": long_at, "data": {"climate.a": long}})
+            store.write("climate_recent", {"t": demo.NOW, "data": recent})
+            series = store.snapshot(demo.NOW).climate["climate.a"]
+        days = [demo.TODAY - timedelta(days=k) for k in range(3, -1, -1)]
+        return [h and round(h["heat"], 1) for h in rules.hours_by_day(series, days, demo.NOW).values()]
+
+    def test_a_heater_that_the_recent_read_leaves_out_does_not_heat_on(self):
+        """Home Assistant answers, but not about this heater: it was renamed or removed. Its last state is not today's."""
+        running, other = [[demo.at(-9, 0), "heat"]], {"climate.b": [[demo.at(-1, 7), "idle"]]}
+        for long_at in (demo.NOW, demo.NOW - 3 * 60 * MIN):
+            self.assertEqual(self.heat(running, other, long_at), [24.0, 24.0, None, None])
+            self.assertEqual(self.heat(running, {}, long_at), [24.0, 24.0, None, None])
+        self.assertEqual(self.heat(running, {"climate.a": [[demo.NOW - 36 * 60 * MIN, "heat"]]}), [24.0, 24.0, 24.0, 18.4])
+
+    def test_what_the_long_read_saw_later_still_counts(self):
+        """The long read has rows from inside the time of the recent one. They hold up to the long read, not after it."""
+        rows = [[demo.at(-9, 0), "heat"], [demo.at(0, 6), "idle"]]
+        self.assertEqual(self.heat(rows, {}), [24.0, 24.0, 24.0, 6.0])
+        self.assertEqual(self.heat(rows, {}, demo.at(0, 15)), [24.0, 24.0, 24.0, None])
+
 
 class MeterFiles(unittest.TestCase):
     def read(self, data):
